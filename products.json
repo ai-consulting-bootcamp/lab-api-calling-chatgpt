@@ -1,0 +1,29 @@
+﻿[
+    {
+        "id":  "15970",
+        "name":  "Turtle Check Men Navy Blue Shirt",
+        "price":  29.99,
+        "category":  "Shirts",
+        "additional_info":  "Navy Blue, casual use",
+        "image_path":  "product_images/15970.jpg",
+        "source_id":  15970
+    },
+    {
+        "id":  "39386",
+        "name":  "Peter England Men Party Blue Jeans",
+        "price":  44.99,
+        "category":  "Jeans",
+        "additional_info":  "Blue, casual use",
+        "image_path":  "product_images/39386.jpg",
+        "source_id":  39386
+    },
+    {
+        "id":  "59263",
+        "name":  "Titan Women Silver Watch",
+        "price":  89.99,
+        "category":  "Watches",
+        "additional_info":  "Silver, casual use",
+        "image_path":  "product_images/59263.jpg",
+        "source_id":  59263
+    }
+]
