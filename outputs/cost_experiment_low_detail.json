@@ -1,0 +1,72 @@
+{
+  "comparison": [
+    {
+      "product_id": 15970,
+      "tokens_in_auto": 8757,
+      "tokens_in_low": 3090,
+      "cost_auto": 0.0014773499999999999,
+      "cost_low": 0.0006279,
+      "saving_%": 57.5
+    },
+    {
+      "product_id": 39386,
+      "tokens_in_auto": 8756,
+      "tokens_in_low": 3089,
+      "cost_auto": 0.0014826,
+      "cost_low": 0.0006403499999999999,
+      "saving_%": 56.8
+    },
+    {
+      "product_id": 59263,
+      "tokens_in_auto": 8754,
+      "tokens_in_low": 3087,
+      "cost_auto": 0.0014930999999999998,
+      "cost_low": 0.0006274499999999999,
+      "saving_%": 58.0
+    }
+  ],
+  "low_listings": {
+    "15970": {
+      "title": "Stylish Navy Blue Turtle Check Shirt for Men",
+      "description": "Elevate your casual wardrobe with the Turtle Check Men Navy Blue Shirt. This expertly crafted shirt features a contemporary turtle check pattern that brings a modern twist to classic style. Made from breathable fabric, it ensures comfort during those crisp fall days, making it perfect for casual outings or relaxed weekends. The rich navy blue color enhances versatility, allowing you to easily pair it with jeans, chinos, or shorts. Designed for the modern man, the shirt has a tailored fit that flatters your silhouette. The short sleeves add a breathable touch, making it ideal for layering under a jacket when temperatures drop. Embrace effortless style and comfort with this essential addition to your wardrobe!",
+      "features": [
+        "Modern turtle check pattern adds a stylish touch",
+        "Comfortable cotton blend for breathability",
+        "Rich navy blue color for versatile pairing",
+        "Tailored fit enhances your silhouette",
+        "Short sleeves perfect for layering",
+        "Perfect for casual outings in fall",
+        "Easy to care for and durable against wear"
+      ],
+      "keywords": "men's shirts, navy blue shirt, casual wear, fall fashion, turtle check pattern, stylish shirts, breathable fabric, tailored fit, comfortable shirt, versatile apparel, short sleeve shirt, men's clothing"
+    },
+    "39386": {
+      "title": "Stylish Peter England Blue Jeans for Men - Summer Ready",
+      "description": "Elevate your casual wardrobe with the Peter England Men Party Blue Jeans. Designed for comfort and style, these jeans boast a rich blue hue that complements any summer outfit. The premium denim fabric offers a perfect blend of durability and flexibility, ensuring you stay comfortable whether you're out with friends or enjoying a weekend getaway.\n\nWith a modern fit that flatters your physique, these jeans feature subtle fading for a trendy, laid-back look. The classic five-pocket design provides ample storage for your essentials, while the versatile color scheme pairs effortlessly with both casual tees and smart shirts. Wear them to parties, casual outings, or relaxed gatherings and turn heads with your effortless style. Dare to stand out with Peter England jeans – where comfort meets fashion!",
+      "features": [
+        "Rich blue color perfect for summer styling",
+        "Premium denim fabric for comfort and durability",
+        "Modern fit that flatters various body types",
+        "Classic five-pocket design for convenience",
+        "Subtle fading for a trendy, casual look",
+        "Versatile for casual outings and summer parties",
+        "Easy to pair with tees, shirts, and footwear"
+      ],
+      "keywords": "Mens jeans, blue jeans, summer fashion, casual wear, Peter England, premium denim, modern fit jeans, trendy jeans, party wear, five-pocket jeans, stylish menswear"
+    },
+    "59263": {
+      "title": "Titan Women Silver Watch – Elegant Casual Timepiece",
+      "description": "Discover effortless elegance with the Titan Women Silver Watch, designed for the modern woman who embraces both style and functionality. Priced at just $24.99, this stunning timepiece features a sleek silver finish that complements any casual outfit, making it the perfect accessory for winter outings. The pristine white dial, paired with minimalist black hour markers, ensures easy readability while adding a touch of sophistication. Its durable stainless steel band is adjustable for maximum comfort, allowing you to wear it all day without a second thought. Whether you're dressing up for a lunch date or stepping out for a casual coffee run, this watch is the ultimate blend of charm and practicality. Elevate your accessory game with a watch that's designed to be cherished and admired.",
+      "features": [
+        "Elegant silver finish",
+        "Minimalist white dial for easy readability",
+        "Durable stainless steel band",
+        "Adjustable for a perfect fit",
+        "Perfect for casual winter wear",
+        "Lightweight design for all-day comfort",
+        "Crafted for the modern woman"
+      ],
+      "keywords": "Titan watch, women's silver watch, casual accessories, winter fashion, elegant timepiece, stainless steel watch, stylish women's watches, affordable luxury, minimalist design, adjustable watch band"
+    }
+  }
+}
