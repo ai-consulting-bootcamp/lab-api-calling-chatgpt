@@ -1,0 +1,53 @@
+[
+  {
+    "product_name": "Turtle Check Men Navy Blue Shirt",
+    "price": 183.9,
+    "listing": {
+      "title": "Stylish Turtle Check Navy Blue Men's Shirt",
+      "description": "Elevate your wardrobe with the Turtle Check Men Navy Blue Shirt, a perfect blend of style and comfort. This premium shirt features a classic check pattern in rich navy blue, designed to make a lasting impression. Whether you're heading to a casual outing or a business casual event, this shirt is your go-to option for an effortlessly sophisticated look. Its comfortable fit and trendy design make it a versatile addition to any man's wardrobe. Pair it with jeans for a weekend brunch or dress pants for a more formal occasion. Make a statement with this timeless piece.",
+      "features": [
+        "Classic check pattern",
+        "Rich navy blue color",
+        "Versatile style for any occasion",
+        "Comfortable fit",
+        "Premium quality fabric",
+        "Suitable for casual and formal wear"
+      ],
+      "keywords": "turtle check shirt, navy blue shirt, men's fashion, stylish men's shirt, casual wear, business casual, premium men's clothing, trendy men's wardrobe, classic check pattern, turtle brand shirt"
+    }
+  },
+  {
+    "product_name": "Peter England Men Party Blue Jeans",
+    "price": 66.61,
+    "listing": {
+      "title": "Stylish Peter England Blue Party Jeans",
+      "description": "Elevate your party look with Peter England Men Party Blue Jeans. Expertly crafted for the modern man, these jeans blend comfort with style, making them a perfect choice for any festive occasion. The rich blue hue adds a touch of elegance, while the high-quality fabric ensures a great fit and long-lasting wear. Whether you're dancing the night away or enjoying a quiet dinner, these jeans will keep you looking sharp and feeling comfortable. Trust Peter England, a brand synonymous with excellence, to bring a sophisticated edge to your wardrobe.",
+      "features": [
+        "Vibrant blue color for a standout look",
+        "Premium quality fabric for comfort",
+        "Perfect fit tailored for men",
+        "Durable for long-lasting wear",
+        "Ideal for parties and special occasions",
+        "Easy to pair with shirts and blazers",
+        "Recognized brand: Peter England"
+      ],
+      "keywords": "Peter England jeans, blue party jeans, men's stylish jeans, blue denim pants, party wear men's jeans, comfortable men's jeans, elegant men's jeans, high-quality men's denim, fashionable men's jeans, men's party attire, men's blue jeans"
+    }
+  },
+  {
+    "product_name": "Titan Women Silver Watch",
+    "price": 99.27,
+    "listing": {
+      "title": "Elegant Titan Women's Silver Watch - Timeless Style",
+      "description": "Discover refined elegance with the Titan Women Silver Watch, a perfect blend of classic style and modern craftsmanship. This exquisite timepiece, designed exclusively for women, features a sleek silver finish that adds a touch of sophistication to any outfit. Its minimalist design makes it an ideal accessory for both formal events and everyday wear. Constructed for durability and comfort, this watch ensures you’re always on time and in style. Elevate your wristwear collection with a watch that embodies grace and precision.",
+      "features": [
+        "Sleek silver finish",
+        "Designed for women",
+        "Minimalist elegant design",
+        "Durable and comfortable",
+        "Perfect for any occasion"
+      ],
+      "keywords": "Titan women watch, silver watch, elegant watch, women's accessories, minimalist design, stylish watch, timeless timepiece, wristwatch, durable watch, modern craftsmanship"
+    }
+  }
+]
