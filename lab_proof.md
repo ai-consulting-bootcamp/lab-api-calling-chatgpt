@@ -17,6 +17,12 @@ Result: the encoded text has 2,388 characters and starts with `/9j/4AAQSkZJRgABA
 
 ![Step 3 output: encoded image length and prefix](proof_images/step3_encode.png)
 
+Run: Step 4 code cells in `apicalling_chatgpt.ipynb`. I defined `create_product_listing_prompt(product_name, price, category, additional_info=None)` with the lab's template. Then I called it with the real data of product 0: `products_df.iloc[0]["name"]`, `["price"]` and `["category"]`, and printed the whole prompt.
+
+Result: the printed prompt has `Name: Turtle Check Men Navy Blue Shirt`, `Price: $67.54` and `Category: Topwear`. The `Additional Info` line is empty, so it leaves one blank line. In the code the JSON example uses double braces `{{ }}`, and in the printed prompt they appear as single braces, so the f-string did not treat the JSON as variables. `:.2f` always shows 2 decimals for the price. The prompt asks for JSON with the fixed keys `title`, `description`, `features` and `keywords`, so in Step 5 `json.loads` can turn the answer into a dictionary. No API call was made in this step, so it cost nothing.
+
+![Step 4 output: the printed prompt for product 0](proof_images/step4_prompt.png)
+
 ## 3. Final output
 
 
