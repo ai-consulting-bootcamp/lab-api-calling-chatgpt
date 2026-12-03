@@ -1,0 +1,29 @@
+{
+  "product_id": 15970,
+  "input_name": "Turtle Check Men Navy Blue Shirt",
+  "price_eur": 29.99,
+  "listing": {
+    "title": "Stylish Turtle Check Men Navy Blue Shirt",
+    "description": "Elevate your casual wardrobe with the Turtle Check Men Navy Blue Shirt. Crafted for comfort and style, this shirt features a classic check pattern that pairs effortlessly with your favorite jeans or chinos. Perfect for everyday wear, it combines versatility and a modern aesthetic at an unbeatable price.",
+    "key_features": [
+      "Classic check pattern for a stylish look",
+      "Made for casual comfort and versatility",
+      "Easy to pair with jeans or trousers",
+      "Available in a rich navy blue color",
+      "Affordable fashion at EUR 29.99"
+    ],
+    "seo_keywords": [
+      "men's navy blue shirt",
+      "casual check shirt",
+      "turtle check shirt",
+      "stylish men's apparel",
+      "affordable men's fashion"
+    ],
+    "visual_check": "The image matches the metadata with a navy blue check shirt."
+  },
+  "usage": {
+    "prompt_tokens": 3015,
+    "completion_tokens": 195
+  },
+  "model": "gpt-4o-mini-2024-07-18"
+}
