@@ -1,0 +1,29 @@
+# Lab proof – API Calling to ChatGPT (M1.05)
+
+## 1. Goal and artifact
+Goal: generate e-commerce product listings automatically from a product image + metadata using OpenAI's vision API.
+Artifact: [`product_listing_generator.ipynb`](./product_listing_generator.ipynb). Outputs are in [`outputs/`](./outputs/).
+
+## 2. One run and its evidence
+- Input: product 15970, "Turtle Check Men Navy Blue Shirt" (image + name, placeholder price $34.99, category, colour/gender/usage/season).
+- Command: `call_vision_api()` with model `gpt-4o-mini`, image sent as base64.
+- Evidence: [`outputs/listing_15970.json`](./outputs/listing_15970.json). JSON parsed with title, description, 7 features, keywords. 8,757 tokens in / 284 out.
+- The model used visual details not in the metadata (check pattern, short sleeves), so it did read the image.
+
+## 3. Final output
+- Batch of 16 products: 15 ok, 1 failed (deliberate test).
+- All results: [`outputs/all_listings.json`](./outputs/all_listings.json)
+- Failures: [`outputs/failures.json`](./outputs/failures.json)
+- Platform-ready table: [`outputs/listings_export.csv`](./outputs/listings_export.csv)
+
+## 4. Failure / limitation
+- **Hallucination:** the model invented facts not in the input ("premium cotton", "machine washable"). In real e-commerce this is a risk. Fix: tell the prompt to only state materials/care if given.
+- The description was ~125 words, below the 150–200 requested.
+- The dataset has no price column, so prices are placeholders by category.
+- The lab had no code template for Steps 5–6. I built them from the official OpenAI Python README (Vision, Nested params and Handling errors sections).
+- The lab's "Access Github Lab" link pointed to openai/openai-python instead of this repo
+- **Placeholder price leaked into titles:** some generated titles include the fake price (e.g. product 15970: "...Navy Blue Shirt for Men - $34.99"). Real prices are needed before publishing, or the prompt should say not to put the price in the title.
+- **Outputs change between runs:** the same product got a different title in Step 5 ("Stylish Turtle Check...") and Step 6 ("Chic Turtle Check..."). The model is not deterministic, so listings should be reviewed before publishing.
+
+## 5. Reusable rule for my next lab
+Prove one request works before writing the loop, and test error handling on purpose with a broken input.

@@ -1,0 +1,8 @@
+[
+  {
+    "product_id": 99999,
+    "name": "TEST - missing image",
+    "status": "failed",
+    "error": "FileNotFoundError: [Errno 2] No such file or directory: 'product_images/does_not_exist.jpg'"
+  }
+]
