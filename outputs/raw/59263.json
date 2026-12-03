@@ -1,0 +1,15 @@
+{
+  "product_id": 59263,
+  "prompt": "Analyze the product image and create a compelling product listing.\n\nProduct Information:\n- Name: Titan Women Silver Watch\n- Category: Accessories > Watches > Watches\n- Additional Info: Colour: Silver; Gender: Women; Season: Winter; Usage: Casual\n\nCreate a professional product listing that includes:\n\n1. title: catchy, SEO-friendly, 60 characters max\n2. description: 150-200 words\n   - highlight key features and benefits\n   - use persuasive but honest language\n   - include details that are visible in the image\n3. features: 5-7 short bullet points\n4. keywords: 10-15 relevant SEO keywords, comma-separated\n\nRules:\n- Be specific about what you see: colours, shapes, patterns, design elements.\n- Mention a material only if it is visible in the image or given above. Do not invent\n  sizes, materials, brands or prices that are not provided.\n\nReturn JSON with exactly this structure:\n{\n    \"title\": \"Product title here\",\n    \"description\": \"Full description here\",\n    \"features\": [\"Feature 1\", \"Feature 2\"],\n    \"keywords\": \"keyword1, keyword2\"\n}",
+  "response_id": "chatcmpl-Er2cDYHm1BQnYEBaZgwqgJTq0VYxq",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "finish_reason": "stop",
+  "raw_text": "{\n  \"title\": \"Titan Women Silver Watch - Elegant Winter Casual Accessory\",\n  \"description\": \"Elevate your everyday style with the Titan Women Silver Watch, a perfect blend of elegance and simplicity. Designed exclusively for women, this watch features a sleek silver-tone finish that complements any winter outfit. The minimalist round dial with subtle hour markers ensures easy readability while adding a touch of sophistication. Its fine mesh strap offers a comfortable and secure fit, making it ideal for casual wear. Whether you're heading to work or enjoying a casual outing, this watch adds a refined sparkle to your wrist without overpowering your look. Durable and stylish, it is a timeless accessory that enhances your wardrobe year-round.\",\n  \"features\": [\n    \"Elegant silver-tone finish for versatile styling\",\n    \"Minimalist round dial with clear hour markers\",\n    \"Comfortable fine mesh strap with secure clasp\",\n    \"Designed specifically for women\",\n    \"Ideal for casual and winter-season wear\",\n    \"Lightweight and durable construction\",\n    \"Perfect accessory to complement any outfit\"\n  ],\n  \"keywords\": \"Titan women watch, silver watch for women, casual women's watch, winter accessory watch, minimalist women's watch, silver mesh strap watch, elegant women's wristwatch, everyday women's watch, women's fashion watch, lightweight watch for women\"\n}",
+  "usage": {
+    "prompt_tokens": 282,
+    "completion_tokens": 262,
+    "total_tokens": 544
+  },
+  "attempts": 1,
+  "latency_s": 5.38
+}

@@ -1,0 +1,15 @@
+{
+  "product_id": 21379,
+  "prompt": "Analyze the product image and create a compelling product listing.\n\nProduct Information:\n- Name: Manchester United Men Solid Black Track Pants\n- Category: Apparel > Bottomwear > Track Pants\n- Additional Info: Colour: Black; Gender: Men; Season: Fall; Usage: Casual\n\nCreate a professional product listing that includes:\n\n1. title: catchy, SEO-friendly, 60 characters max\n2. description: 150-200 words\n   - highlight key features and benefits\n   - use persuasive but honest language\n   - include details that are visible in the image\n3. features: 5-7 short bullet points\n4. keywords: 10-15 relevant SEO keywords, comma-separated\n\nRules:\n- Be specific about what you see: colours, shapes, patterns, design elements.\n- Mention a material only if it is visible in the image or given above. Do not invent\n  sizes, materials, brands or prices that are not provided.\n\nReturn JSON with exactly this structure:\n{\n    \"title\": \"Product title here\",\n    \"description\": \"Full description here\",\n    \"features\": [\"Feature 1\", \"Feature 2\"],\n    \"keywords\": \"keyword1, keyword2\"\n}",
+  "response_id": "chatcmpl-Er2cJeuW4446iiBxcngEyciiDX0q6",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "finish_reason": "stop",
+  "raw_text": "{\n  \"title\": \"Manchester United Black Men's Casual Track Pants\",\n  \"description\": \"Step up your casual wear with the Manchester United Men Solid Black Track Pants, designed for comfort and style this fall. These sleek black track pants feature a modern, tapered fit that enhances mobility while maintaining a sharp silhouette. The bold Manchester United logo on the left thigh adds a sporty and authentic touch, perfect for fans and active men alike. Crafted for casual use, these track pants offer versatility whether you're relaxing at home, heading out for errands, or enjoying light workouts. The elastic waistband ensures a secure, comfortable fit, while the clean solid black color makes it easy to pair with various tops. Ideal for the fall season, these pants combine practical design with fan-centric appeal, making them a must-have in any wardrobe.\",\n  \"features\": [\n    \"Solid black color for versatile styling\",\n    \"Manchester United logo on left thigh\",\n    \"Elastic waistband for a comfortable fit\",\n    \"Tapered leg design for modern appearance\",\n    \"Ideal for casual wear and light activities\",\n    \"Perfect for fall season comfort\"\n  ],\n  \"keywords\": \"Manchester United track pants, men’s black track pants, casual track pants, fall bottomwear, men’s sportswear, tapered track pants, elastic waistband pants, football fan apparel, men's casual pants, solid black track pants, Manchester United apparel\"\n}",
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 280,
+    "total_tokens": 567
+  },
+  "attempts": 1,
+  "latency_s": 4.65
+}

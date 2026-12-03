@@ -1,0 +1,38 @@
+[
+  {
+    "scenario": "missing image file",
+    "handled": true,
+    "stage": "image",
+    "error_type": "ImageError",
+    "status_code": null,
+    "attempts": null,
+    "message": "Image not found: product_images\\does_not_exist.jpg"
+  },
+  {
+    "scenario": "corrupt image file",
+    "handled": true,
+    "stage": "image",
+    "error_type": "ImageError",
+    "status_code": null,
+    "attempts": null,
+    "message": "Image is corrupted or unreadable: product_images\\corrupt_test.jpg (UnidentifiedImageError)"
+  },
+  {
+    "scenario": "unknown model name",
+    "handled": true,
+    "stage": "api",
+    "error_type": "NotFoundError",
+    "status_code": 404,
+    "attempts": 1,
+    "message": "Error code: 404 - The model `gpt-model-that-does-not-exist` does not exist or you do not have access to it."
+  },
+  {
+    "scenario": "invalid API key",
+    "handled": true,
+    "stage": "api",
+    "error_type": "AuthenticationError",
+    "status_code": 401,
+    "attempts": 1,
+    "message": "Error code: 401 - Incorrect API key provided: sk-this-***********************0000. You can find your API key at https://platform.openai.com/account/api-keys."
+  }
+]

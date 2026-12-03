@@ -1,0 +1,50 @@
+{
+  "product_id": 15970,
+  "name": "Turtle Check Men Navy Blue Shirt",
+  "category": "Apparel > Topwear > Shirts",
+  "image_path": "product_images\\15970.jpg",
+  "listing": {
+    "title": "Turtle Check Men Navy Blue Casual Shirt for Fall",
+    "description": "Elevate your casual wardrobe with the Turtle Check Men Navy Blue Shirt, designed specifically for the fall season. This shirt features a classic checkered pattern in navy blue and white, offering a timeless and versatile look. The full-sleeve design with buttoned cuffs provides both comfort and style, making it perfect for everyday wear or casual outings. The shirt’s structured collar adds a touch of sophistication, while the front button placket ensures easy wearability. Crafted for men who appreciate a blend of style and comfort, this shirt pairs effortlessly with jeans or chinos for a laid-back yet polished appearance. The breathable fabric ensures comfort throughout the day, making it ideal for layering or standalone wear in cooler weather.",
+    "features": [
+      "Classic navy blue and white checkered pattern",
+      "Full-sleeve design with buttoned cuffs",
+      "Structured collar for a polished look",
+      "Front button placket for easy wear",
+      "Perfect for casual fall outings",
+      "Versatile styling options with jeans or chinos",
+      "Comfortable fit suitable for all-day wear"
+    ],
+    "keywords": "navy blue shirt, men’s check shirt, casual fall shirt, full-sleeve shirt, turtle check pattern, men’s topwear, buttoned cuffs shirt, casual men’s shirt, comfortable fall shirt, structured collar shirt"
+  },
+  "quality_warnings": [
+    "description has 117 words (asked 150-200)"
+  ],
+  "model": "gpt-4.1-mini-2025-04-14",
+  "response_id": "chatcmpl-Er2bvxQZdawMc588SEUW7xjhBlkXK",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 286,
+    "completion_tokens": 293,
+    "total_tokens": 579
+  },
+  "attempts": 1,
+  "latency_s": 5.56,
+  "settings": {
+    "detail": "low",
+    "temperature": 0.7
+  },
+  "run_at": "2026-12-03T15:02:12+00:00",
+  "input": {
+    "id": 15970,
+    "name": "Turtle Check Men Navy Blue Shirt",
+    "price": null,
+    "category": "Apparel > Topwear > Shirts",
+    "additional_info": "Colour: Navy Blue; Gender: Men; Season: Fall; Usage: Casual",
+    "image_path": "product_images\\15970.jpg"
+  },
+  "image_size_px": [
+    60,
+    80
+  ]
+}

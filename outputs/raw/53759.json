@@ -1,0 +1,15 @@
+{
+  "product_id": 53759,
+  "prompt": "Analyze the product image and create a compelling product listing.\n\nProduct Information:\n- Name: Puma Men Grey T-shirt\n- Category: Apparel > Topwear > Tshirts\n- Additional Info: Colour: Grey; Gender: Men; Season: Summer; Usage: Casual\n\nCreate a professional product listing that includes:\n\n1. title: catchy, SEO-friendly, 60 characters max\n2. description: 150-200 words\n   - highlight key features and benefits\n   - use persuasive but honest language\n   - include details that are visible in the image\n3. features: 5-7 short bullet points\n4. keywords: 10-15 relevant SEO keywords, comma-separated\n\nRules:\n- Be specific about what you see: colours, shapes, patterns, design elements.\n- Mention a material only if it is visible in the image or given above. Do not invent\n  sizes, materials, brands or prices that are not provided.\n\nReturn JSON with exactly this structure:\n{\n    \"title\": \"Product title here\",\n    \"description\": \"Full description here\",\n    \"features\": [\"Feature 1\", \"Feature 2\"],\n    \"keywords\": \"keyword1, keyword2\"\n}",
+  "response_id": "chatcmpl-Er2cPF1Uatt7NEOag0kiMG0KQjQt6",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "finish_reason": "stop",
+  "raw_text": "{\n  \"title\": \"Puma Men Grey Casual Summer T-Shirt - Stylish & Comfortable\",\n  \"description\": \"Elevate your casual wardrobe with the Puma Men Grey T-shirt, designed for style and comfort during the summer season. This grey t-shirt showcases a subtle heathered texture, adding a modern and versatile look that pairs effortlessly with any casual outfit. Featuring a classic crew neckline and short sleeves, it ensures breathability and ease of movement for daily wear. Perfect for men seeking a relaxed yet polished style, this t-shirt is ideal for casual outings, weekend hangouts, or light outdoor activities. The muted grey tone offers timeless appeal, making it a staple piece in your topwear collection. Whether you're heading out for a casual day or layering under a jacket, this Puma t-shirt combines simplicity with sporty elegance.\",\n  \"features\": [\n    \"Classic grey color with a subtle heathered pattern\",\n    \"Designed specifically for men\",\n    \"Short sleeves and crew neckline for comfort\",\n    \"Ideal for casual and summer wear\",\n    \"Lightweight and breathable fabric\",\n    \"Versatile style that pairs with various outfits\",\n    \"Perfect for everyday casual use\"\n  ],\n  \"keywords\": \"Puma men t-shirt, grey t-shirt men, casual summer t-shirt, men's topwear, grey casual tee, summer t-shirt men, men's grey shirt, lightweight t-shirt, breathable men's t-shirt, casual men's wear, Puma casual topwear, men's summer fashion, grey heathered t-shirt, sporty men's t-shirt\"\n}",
+  "usage": {
+    "prompt_tokens": 285,
+    "completion_tokens": 311,
+    "total_tokens": 596
+  },
+  "attempts": 1,
+  "latency_s": 5.97
+}

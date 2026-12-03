@@ -1,0 +1,15 @@
+{
+  "product_id": 26960,
+  "prompt": "Analyze the product image and create a compelling product listing.\n\nProduct Information:\n- Name: Jealous 21 Women Purple Shirt\n- Category: Apparel > Topwear > Shirts\n- Additional Info: Colour: Purple; Gender: Women; Season: Summer; Usage: Casual\n\nCreate a professional product listing that includes:\n\n1. title: catchy, SEO-friendly, 60 characters max\n2. description: 150-200 words\n   - highlight key features and benefits\n   - use persuasive but honest language\n   - include details that are visible in the image\n3. features: 5-7 short bullet points\n4. keywords: 10-15 relevant SEO keywords, comma-separated\n\nRules:\n- Be specific about what you see: colours, shapes, patterns, design elements.\n- Mention a material only if it is visible in the image or given above. Do not invent\n  sizes, materials, brands or prices that are not provided.\n\nReturn JSON with exactly this structure:\n{\n    \"title\": \"Product title here\",\n    \"description\": \"Full description here\",\n    \"features\": [\"Feature 1\", \"Feature 2\"],\n    \"keywords\": \"keyword1, keyword2\"\n}",
+  "response_id": "chatcmpl-Er2ciEsKxuHKK69OIutD1Bbmbmtt7",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "finish_reason": "stop",
+  "raw_text": "{\n  \"title\": \"Jealous 21 Women Purple Casual Summer Shirt\",\n  \"description\": \"Elevate your casual summer wardrobe with the Jealous 21 Women Purple Shirt. This stylish topwear features a rich purple shade that adds a vibrant pop of color to your outfit. Designed specifically for women, it's perfect for everyday casual wear during the warm summer months. The shirt flaunts a classic collar and button-down front, offering a timeless and versatile look. Its tailored fit flatters your silhouette while providing comfort and ease of movement. The short sleeves make it ideal for staying cool and fashionable under the sun. Whether paired with jeans or skirts, this shirt brings effortless style and a fresh, lively vibe to your summer collection.\",\n  \"features\": [\n    \"Vibrant purple color for a bold summer look\",\n    \"Classic collar with button-down front design\",\n    \"Short sleeves for breathability and comfort\",\n    \"Tailored fit enhances silhouette\",\n    \"Perfect for casual summer outings\",\n    \"Lightweight and easy to style\",\n    \"Ideal for everyday wear\"\n  ],\n  \"keywords\": \"Jealous 21, women shirt, purple shirt, casual summer top, women's casual wear, summer shirt, button-down shirt, short sleeve shirt, purple topwear, women's fashion, summer clothing, stylish women's shirt, casual shirt for women, breathable shirt\"\n}",
+  "usage": {
+    "prompt_tokens": 286,
+    "completion_tokens": 276,
+    "total_tokens": 562
+  },
+  "attempts": 1,
+  "latency_s": 4.47
+}
