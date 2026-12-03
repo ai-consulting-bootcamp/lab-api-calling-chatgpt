@@ -1,0 +1,147 @@
+[
+  {
+    "product_id": 15970,
+    "input_name": "Turtle Check Men Navy Blue Shirt",
+    "price_eur": 29.99,
+    "listing": {
+      "title": "Stylish Turtle Check Men Navy Blue Shirt",
+      "description": "Elevate your casual wardrobe with the Turtle Check Men Navy Blue Shirt. Crafted for comfort and style, this shirt features a trendy check pattern, perfect for any laid-back occasion. Pair it with jeans or shorts for a relaxed yet fashionable look.",
+      "key_features": [
+        "Trendy navy blue check pattern",
+        "Comfortable fit for casual wear",
+        "Short sleeves for warm weather",
+        "Easy to pair with various outfits",
+        "Available at an affordable price"
+      ],
+      "seo_keywords": [
+        "navy blue shirt",
+        "men's casual shirt",
+        "check pattern shirt",
+        "turtle check shirt",
+        "stylish men's apparel"
+      ],
+      "visual_check": "The image matches the product description and metadata."
+    },
+    "usage": {
+      "prompt_tokens": 3015,
+      "completion_tokens": 169
+    },
+    "model": "gpt-4o-mini-2024-07-18"
+  },
+  {
+    "product_id": 39386,
+    "input_name": "Peter England Men Party Blue Jeans",
+    "price_eur": 49.99,
+    "listing": {
+      "title": "Stylish Peter England Men's Blue Party Jeans",
+      "description": "Elevate your casual wardrobe with Peter England Men's Party Blue Jeans. Designed for comfort and style, these jeans are perfect for any casual outing. Their versatile blue hue pairs effortlessly with a variety of tops, making them a must-have addition to your collection.",
+      "key_features": [
+        "Stylish blue color for versatile wear",
+        "Comfortable fit ideal for casual outings",
+        "Durable fabric for long-lasting use",
+        "Classic design with modern appeal",
+        "Available in various sizes"
+      ],
+      "seo_keywords": [
+        "peter england jeans",
+        "men's blue jeans",
+        "casual jeans",
+        "party wear jeans",
+        "men's apparel"
+      ],
+      "visual_check": "The image matches the metadata description."
+    },
+    "usage": {
+      "prompt_tokens": 3014,
+      "completion_tokens": 169
+    },
+    "model": "gpt-4o-mini-2024-07-18"
+  },
+  {
+    "product_id": 59263,
+    "input_name": "Titan Women Silver Watch",
+    "price_eur": 89.99,
+    "listing": {
+      "title": "Titan Women's Elegant Silver Watch",
+      "description": "Elevate your casual style with the Titan Women's Silver Watch. This chic timepiece features a sleek silver finish and a minimalist design, perfect for everyday wear. With its reliable quartz movement and comfortable bracelet, it's the ideal accessory for any outfit.",
+      "key_features": [
+        "Stylish silver finish",
+        "Minimalist design",
+        "Comfortable bracelet",
+        "Reliable quartz movement",
+        "Perfect for casual occasions"
+      ],
+      "seo_keywords": [
+        "women's silver watch",
+        "casual wristwatch",
+        "Titan watch for women",
+        "elegant silver watch",
+        "fashion accessories women"
+      ],
+      "visual_check": "The image matches the metadata."
+    },
+    "usage": {
+      "prompt_tokens": 3011,
+      "completion_tokens": 161
+    },
+    "model": "gpt-4o-mini-2024-07-18"
+  },
+  {
+    "product_id": 21379,
+    "input_name": "Manchester United Men Solid Black Track Pants",
+    "price_eur": 34.99,
+    "listing": {
+      "title": "Manchester United Solid Black Track Pants for Men",
+      "description": "Show your support for Manchester United with these stylish solid black track pants. Designed for comfort and casual wear, they feature a sleek fit and the iconic club logo. Perfect for lounging or training, these pants are a must-have for any fan.",
+      "key_features": [
+        "Official Manchester United club logo",
+        "Comfortable fit for casual wear",
+        "Durable fabric for long-lasting use",
+        "Stylish solid black design",
+        "Ideal for lounging or sports activities"
+      ],
+      "seo_keywords": [
+        "manchester united track pants",
+        "black men's track pants",
+        "casual wear",
+        "sports apparel",
+        "men's bottomwear"
+      ],
+      "visual_check": "The image matches the metadata."
+    },
+    "usage": {
+      "prompt_tokens": 3016,
+      "completion_tokens": 166
+    },
+    "model": "gpt-4o-mini-2024-07-18"
+  },
+  {
+    "product_id": 53759,
+    "input_name": "Puma Men Grey T-shirt",
+    "price_eur": 19.99,
+    "listing": {
+      "title": "Stylish Puma Men Grey T-shirt for Casual Comfort",
+      "description": "Elevate your casual wardrobe with the Puma Men Grey T-shirt. Perfect for everyday wear, this tee offers a comfortable fit and a sleek design, making it an essential addition to your collection. Crafted for style and versatility, it pairs effortlessly with your favorite jeans or shorts.",
+      "key_features": [
+        "Comfortable fit for all-day wear",
+        "Stylish grey color",
+        "Durable fabric for long-lasting use",
+        "Versatile for casual outings",
+        "Easy to pair with any outfit"
+      ],
+      "seo_keywords": [
+        "puma t-shirt",
+        "men's casual wear",
+        "grey t-shirt",
+        "stylish top",
+        "apparel for men"
+      ],
+      "visual_check": "The image matches the metadata description."
+    },
+    "usage": {
+      "prompt_tokens": 3014,
+      "completion_tokens": 175
+    },
+    "model": "gpt-4o-mini-2024-07-18"
+  }
+]

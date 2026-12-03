@@ -1,0 +1,8 @@
+[
+  {
+    "product_id": -1,
+    "name": "Broken product (missing image)",
+    "error_type": "FileNotFoundError",
+    "error": "Image not found: data/images/does_not_exist.jpg"
+  }
+]
