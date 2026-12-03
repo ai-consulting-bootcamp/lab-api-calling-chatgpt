@@ -31,8 +31,20 @@ Second run: when I used Restart and Run All, the API was called again and the an
 
 ![Step 5 output (first run): API answer, token usage and parsed values](proof_images/step5_api_call.png)
 
-## 3. Final output
+Run: Step 6 code cells in `apicalling_chatgpt.ipynb`. I processed the products in two stages: first `products_df.head(3)`, then the other 17 rows with `products_df.iloc[3:]`. The loop calls `generate_listing` and `parse_listing` inside one `try/except`, adds each success to `results` and each failure to `failures` (with the `id`, the error and the raw answer), and adds `response.usage.total_tokens` after each call. I saved the 20 listings in [`listings.json`](listings.json) with `json.dump` and read them back with `json.load`. I also tested the error handling on purpose with a copy of a row whose image path does not exist.
 
+Result: the 3-product stage gave 3 ok, 0 failed and 2,285 tokens. The full batch gave 20 ok, 0 failed and 15,105 tokens in total, about 755 tokens per product and roughly 8 cents at gpt-4o list prices. `len(results) + len(failures)` is 20. The failure test gave `0 ok, 1 failed`, with the error `[Errno 2] No such file or directory: 'product_images/does_not_exist.jpg'` and `raw: None`, so it failed before the API call and cost nothing.
+
+Quality check of the 20 listings against my prompt: 19 of 20 titles have 60 characters or less (one has 61), 20 of 20 have 5 to 7 features, 18 of 20 have 10 to 15 keywords, and 0 of 20 descriptions have 150 to 200 words. The descriptions have between 98 and 131 words, an average of 111.7.
+
+![Step 6 batch: 20 ok, 0 failed, 15,105 tokens](proof_images/step6_batch.png)
+![Step 6 failure test: missing image is recorded in the failures list](proof_images/step6_failure_test.png)
+![Step 6 quality check: counts against the prompt rules](proof_images/step6_quality.png)
+
+## 3. Final output
+The batch generated 20 product listings with `gpt-4o` from 20 product images, with no failures. They are saved in [`listings.json`](listings.json). Each listing has `id`, `name`, `title`, `description`, `features` and `keywords`. The whole batch used 15,105 tokens, about 8 cents. For example, the Turtle Check shirt got the title "Navy Blue Checkered Shirt for Men - Casual Elegance" and the Titan watch got "Elegant Titan Silver Women's Watch - Timeless Style".
+
+Quality against my prompt: 19 of 20 titles up to 60 characters, 20 of 20 with 5 to 7 features, 18 of 20 with 10 to 15 keywords, and 0 of 20 descriptions with 150 to 200 words (98 to 131 words, average 111.7).
 
 ## 4. One failure or limitation
 Problem: when I ran the loading cell first in a new kernel, it printed `name 'load_dataset' is not defined`, and then `name 'pd' is not defined`. The cause was that the import cell had not been run in this kernel session. The lab template catches this error in `except` and switches to fake local data (`images/product1.jpg`), so the message looked like a download problem. It was not one. I ran the import cell first and the dataset loaded.
@@ -42,6 +54,10 @@ Limitation: the dataset has no price column, so the prices I generated in Step 2
 Limitation (Step 5): the model does not always follow the prompt. The description has 97 words, but I asked for 150 to 200. The model also invents details it cannot see in a 60 x 80 pixel image, such as "premium cotton fabric" and "button-down design". A listing like this needs a human check before publishing. The answer also came with a ```json fence, so `json.loads` on the raw text would fail. `parse_listing` only removes a fence that starts with exactly ```json.
 
 Limitation (Step 3): the images are very small, 60 x 80 pixels (1,789 bytes for `product_0.jpg`). The model will see the product type and the main colors, but probably not fine details such as logos or fabric. The listings may be less specific than with larger images.
+
+Limitation (Step 6): the model followed the structure of the prompt (JSON, 5 to 7 features, about 10 to 15 keywords), but not the exact lengths. 0 of 20 descriptions reached 150 words, and one title had 61 characters. If the length matters, the prompt needs a stricter instruction (for example "at least 150 words"), or the code needs to check the length and ask again. I did not test this, to keep the cost low. Another limit: I only tested the error handling with a missing image file. I did not trigger a rate-limit error or an invalid JSON answer, so those cases are untested, and the loop has no retry.
+
+Mistake I made and fixed: my first quality check counted characters for the description and the keywords (`len(...)` on text), which gave `20 of 20` and `0 of 20`. Both numbers were wrong. After I used `.split()` and `.split(",")`, the real counts were 0 of 20 and 18 of 20.
 
 ## 5. One reusable rule for my next lab
 If a notebook says `name 'x' is not defined`, run the import cell first, or restart the kernel and run all cells from the top.
