@@ -2,7 +2,7 @@
 
 ## 1. Lab goal and file changed
 Goal: build an automated product listing generator. It sends a product image and basic product data to the OpenAI API and gets back a title, a description, key features and SEO keywords.
-Files: `apicalling_chatgpt.ipynb`, `product_images/` (the saved product images).
+Files: `apicalling_chatgpt.ipynb`, `product_images/` (the saved product images), `listings.json` (the 20 listings from Step 6) and `listings_improved.json` (the 20 listings from the bonus challenge).
 
 ## 2. One run and its evidence
 Run: Step 2 code cells in `apicalling_chatgpt.ipynb`. I loaded the first 20 rows of `ashraq/fashion-product-images-small` with `load_dataset(..., split="train[:20]")`. I tested the loop with 3 products first. Then I saved the 20 images to `product_images/` as `product_0.jpg` to `product_19.jpg` and built `products_df` with the columns `id`, `name`, `price`, `category` and `image_path`.
@@ -40,6 +40,12 @@ Quality check of the 20 listings against my prompt: 19 of 20 titles have 60 char
 ![Step 6 batch: 20 ok, 0 failed, 15,105 tokens](proof_images/step6_batch.png)
 ![Step 6 failure test: missing image is recorded in the failures list](proof_images/step6_failure_test.png)
 ![Step 6 quality check: counts against the prompt rules](proof_images/step6_quality.png)
+
+Bonus run: Challenge 4 (quality scoring) in `apicalling_chatgpt.ipynb`. I wrote `check_listing(listing)`, which returns the list of broken rules, and scored each listing as 4 minus the number of problems. I gave `generate_listing` an optional `extra` instruction and wrote `generate_checked(row, max_attempts=2)`, which checks a listing and tries again at most once with a stricter instruction. I tested three wordings on products that had failed, and then ran all 20 products with the best one. The results are in [`listings_improved.json`](listings_improved.json). `listings.json` from Step 6 is unchanged.
+
+Bonus result: on the 20 listings from Step 6, all 20 were flagged and the average score was 2.85 out of 4. The wording "between 150 and 200 words" gave 148 and 137 words, "about 180 words" gave 145 and 145, and "about 220 words" gave 173 and 175, so the model writes about 20% fewer words than I ask for. With the 220-word instruction, the 20 listings had 20 of 20 titles up to 60 characters, 20 of 20 with 5 to 7 features, 18 of 20 descriptions with 150 to 200 words and 20 of 20 with 10 to 15 keywords. The average score was 3.9 out of 4. The descriptions had 144 to 187 words (average 165.4). Two descriptions still failed, with 147 and 144 words. The run used 32,068 tokens for 40 calls, about twice as much as Step 6, because attempt 1 failed for all 20 products. Starting with the stricter instruction would have been cheaper.
+
+![Bonus: improved batch, quality counts and average score](proof_images/bonus_batch.png)
 
 ## 3. Final output
 The batch generated 20 product listings with `gpt-4o` from 20 product images, with no failures. They are saved in [`listings.json`](listings.json). Each listing has `id`, `name`, `title`, `description`, `features` and `keywords`. The whole batch used 15,105 tokens, about 8 cents. For example, the Turtle Check shirt got the title "Navy Blue Checkered Shirt for Men - Casual Elegance" and the Titan watch got "Elegant Titan Silver Women's Watch - Timeless Style".
