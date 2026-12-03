@@ -1,0 +1,77 @@
+[
+  {
+    "id": "15970",
+    "product": {
+      "id": "15970",
+      "name": "Turtle Check Men Navy Blue Shirt",
+      "price": 29.99,
+      "category": "Shirts",
+      "additional_info": "Navy Blue, casual use",
+      "image_path": "product_images/15970.jpg",
+      "source_id": 15970
+    },
+    "listing": {
+      "title": "Stylish Turtle Check Men Navy Blue Casual Shirt",
+      "description": "Step into style with the Turtle Check Men Navy Blue Shirt, your go-to for casual outings. This shirt showcases a trendy checked pattern that effortlessly complements your wardrobe. Ideal for a laid-back look, the navy blue hue offers versatility, pairing seamlessly with jeans or chinos for an effortless ensemble. A perfect pick for relaxed weekends or casual Fridays, this shirt provides you with endless styling options. Suggest pairing it with white sneakers or loafers to enhance your casual vibe. Its classic design is suitable for various occasions, ensuring you look sharp wherever you go. The modern check pattern adds a touch of sophistication without compromising on comfort and ease. Whether you're heading for a coffee run or meeting up with friends, this Turtle Check shirt is your reliable choice. Easy to match with a variety of accessories, it becomes a staple in your casual wear collection, making everyday dressing a breeze.",
+      "features": [
+        "Navy blue color",
+        "Casual style",
+        "Trendy check pattern",
+        "Suitable for various occasions",
+        "Easy pairing with jeans or chinos",
+        "Excellent for casual outings"
+      ],
+      "keywords": "Turtle Check, men shirt, navy blue, casual shirt, checked pattern, fashion shirt, stylish men, casual wear, men's apparel, trendy shirt, men's fashion, everyday shirt, wardrobe essential, versatile shirt, men's clothing"
+    }
+  },
+  {
+    "id": "39386",
+    "product": {
+      "id": "39386",
+      "name": "Peter England Men Party Blue Jeans",
+      "price": 44.99,
+      "category": "Jeans",
+      "additional_info": "Blue, casual use",
+      "image_path": "product_images/39386.jpg",
+      "source_id": 39386
+    },
+    "listing": {
+      "title": "Peter England Blue Party Jeans for Men - Stylish & Casual",
+      "description": "Elevate your casual wardrobe with the Peter England Men Party Blue Jeans, priced at $44.99. Perfect for versatile styling, these jeans offer a fashionable choice for your next gathering. The striking blue color effortlessly complements a variety of casual tops, whether you're aiming for a relaxed look or something a bit more refined. Pair these jeans with a graphic tee for an easy-going vibe, or dress them up with a crisp shirt for a more polished appearance. The design ensures you'll be stepping out in style, no matter the occasion, making these jeans a must-have. Ideal for casual outings, meet-ups with friends, or even a laid-back day at work, these jeans are as adaptable as your schedule demands. Discover the effortless blend of comfort and style with Peter England's latest offering, designed to keep you looking your best. With these jeans in your wardrobe, you're prepared for any kind of social event. Elevate your everyday style today.",
+      "features": [
+        "Blue color ideal for casual wear",
+        "Versatile for various occasions",
+        "Stylish design for modern look",
+        "Great for pairing with shirts or tees",
+        "Affordable price at $44.99"
+      ],
+      "keywords": "Peter England, men jeans, party jeans, blue jeans, casual jeans, men's fashion, stylish jeans, comfortable jeans, versatile jeans, party wear, men's casual wear, men's denim, trendy jeans"
+    }
+  },
+  {
+    "id": "59263",
+    "product": {
+      "id": "59263",
+      "name": "Titan Women Silver Watch",
+      "price": 89.99,
+      "category": "Watches",
+      "additional_info": "Silver, casual use",
+      "image_path": "product_images/59263.jpg",
+      "source_id": 59263
+    },
+    "listing": {
+      "title": "Titan Women's Silver Watch - Elegant and Timeless Design",
+      "description": "The Titan Women Silver Watch represents elegance fused with simplicity. Featuring a sleek, all-silver design, this watch is perfect for any casual occasion. Its minimalist dial and classic band make it a versatile accessory suitable for any outfit. Ideal for daily wear, it seamlessly transitions from work to a casual evening out, ensuring you're always in style. A perfect blend of function and fashion, this watch makes a wonderful gift for someone special or a lovely treat for yourself. Its understated charm adds a touch of sophistication to any ensemble, catching the eye with subtle grace. Consider pairing it with silver jewelry to complement its polished look. Experience the understated elegance and reliable craftsmanship that comes with every Titan timepiece. Elevate your accessory game today with this stunning piece that captures the essence of timeless fashion. Make every moment count with the Titan Women Silver Watch, a stylish companion for life’s everyday adventures.",
+      "features": [
+        "Elegant silver design",
+        "Minimalist casual style",
+        "Versatile for daily wear",
+        "Ideal for gifts",
+        "Complements any outfit",
+        "Sophisticated look",
+        "Reliable craftsmanship"
+      ],
+      "keywords": "Titan watch, women's watch, silver watch, casual watch, elegant watch, minimalist watch, stylish watch, daily wear watch, fashionable watch, gift watch, jewelry accessory, silver accessory, timeless design, versatile watch, wristwatch"
+    }
+  }
+]
