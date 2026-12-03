@@ -27,3 +27,9 @@ Artifact: [`product_listing_generator.ipynb`](./product_listing_generator.ipynb)
 
 ## 5. Reusable rule for my next lab
 Prove one request works before writing the loop, and test error handling on purpose with a broken input.
+## 6. Bonus challenges
+- **Challenge 3 – Cost tracking:** ~$0.0015 per listing (~$1.48 per 1,000). The image is ~89% of the cost; `detail: "low"` cut cost by ~57% with no visible quality loss on these small images.
+- **Challenge 4 – Quality scoring:** automatic checks based on the Step 4 prompt rules. All 15 v1 listings failed (avg 68/100); a targeted v2 prompt raised the average to 85 and removed high-risk claims ("cotton", "machine washable"). Keyword checks produced false positives ("denim" on jeans) and false negatives ("breathability").
+- **Challenge 2 – Style customization:** 3 styles × 3 products. Style changes were measurable (sentence length, exclamations), but style instructions sometimes overrode quality rules (Gen Z under 150 words) and leaked into the copy ("Ideal for Gen Z shoppers").
+- **Challenge 1 – Multi-image:** not done. The dataset has only one image per product.
+- **Challenge 5 – Integration:** partly done (CSV export with product IDs in `outputs/listings_export.csv`).
