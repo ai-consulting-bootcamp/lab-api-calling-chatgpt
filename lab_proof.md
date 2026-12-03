@@ -11,6 +11,12 @@ Result: the dataset loaded with the columns `id`, `gender`, `masterCategory`, `s
 
 ![Step 2 output: products_df with 20 rows and the image check](proof_images/step2_products_df.png)
 
+Run: Step 3 code cell in `apicalling_chatgpt.ipynb`. I defined `encode_image_to_base64(image_path)`. It opens the file in binary mode (`"rb"`), reads the bytes, encodes them with `base64.b64encode` and decodes the result to a normal string. I tested it on one product only: the first row of `products_df`, `product_images/product_0.jpg`.
+
+Result: the encoded text has 2,388 characters and starts with `/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcG`. `/9j/` is how the first bytes of a JPEG file look in base64, so the file was read correctly. The file itself is 1,789 bytes, so the text is about one third bigger (1,789 x 4/3 is about 2,385, plus padding). The API request is JSON, which is text, so the image must be turned into text before it can be sent. The image is only 60 x 80 pixels.
+
+![Step 3 output: encoded image length and prefix](proof_images/step3_encode.png)
+
 ## 3. Final output
 
 
@@ -18,6 +24,8 @@ Result: the dataset loaded with the columns `id`, `gender`, `masterCategory`, `s
 Problem: when I ran the loading cell first in a new kernel, it printed `name 'load_dataset' is not defined`, and then `name 'pd' is not defined`. The cause was that the import cell had not been run in this kernel session. The lab template catches this error in `except` and switches to fake local data (`images/product1.jpg`), so the message looked like a download problem. It was not one. I ran the import cell first and the dataset loaded.
 
 Limitation: the dataset has no price column, so the prices in `products_df` are not real. The listing prompt in Step 4 uses the price, so the prices in the generated listings will be random numbers.
+
+Limitation (Step 3): the images are very small, 60 x 80 pixels (1,789 bytes for `product_0.jpg`). The model will see the product type and the main colors, but probably not fine details such as logos or fabric. The listings may be less specific than with larger images.
 
 ## 5. One reusable rule for my next lab
 If a notebook says `name 'x' is not defined`, run the import cell first, or restart the kernel and run all cells from the top.
