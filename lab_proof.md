@@ -5,6 +5,12 @@ Goal: build an automated product listing generator. It sends a product image and
 Files: `apicalling_chatgpt.ipynb`, `product_images/` (the saved product images), `listings.json` (the 20 listings from Step 6) and `listings_improved.json` (the 20 listings from the bonus challenge).
 
 ## 2. One run and its evidence
+Run: Step 1 code cells in `apicalling_chatgpt.ipynb`. I loaded the key from a `.env` file with `load_dotenv(...)`, read it with `os.getenv("OPENAI_API_KEY")` and created the client with `OpenAI(api_key=...)`. The `.env` file is in a folder outside this repo (`Documents/Ironhack/dotenv`), and my `.gitignore` ignores `dotenv/` and `.env` files, so the key is never committed. The notebook only has the path, never the key.
+
+Result: the checkpoint printed `True` (the key is set) and `<class 'openai.OpenAI'>` (the client was created without errors). I print only `True` or `False`, never the key. This step makes no API call, so it cost nothing.
+
+![Step 1 output: key is set and client created](proof_images/step1_setup.png)
+
 Run: Step 2 code cells in `apicalling_chatgpt.ipynb`. I loaded the first 20 rows of `ashraq/fashion-product-images-small` with `load_dataset(..., split="train[:20]")`. I tested the loop with 3 products first. Then I saved the 20 images to `product_images/` as `product_0.jpg` to `product_19.jpg` and built `products_df` with the columns `id`, `name`, `price`, `category` and `image_path`.
 
 Result: the dataset loaded with the columns `id`, `gender`, `masterCategory`, `subCategory`, `articleType`, `baseColour`, `season`, `year`, `usage`, `productDisplayName` and `image`. `products_df` has 20 rows and 5 columns, and `Path(products_df.iloc[0]["image_path"]).exists()` prints `True`. `name` comes from `productDisplayName` and `category` comes from `subCategory`. The dataset has no price column, so I generated random prices between 9.99 and 99.99 with `random.seed(42)`, so the prices are the same on every run. In Step 4 I decided not to use the price in the prompt, so the `price` column is not used after Step 2. The 20 products are mixed (shirts, jeans, watches, bags, shoes, slippers, a belt, socks and a bra), which is useful for testing the model on different product types.
