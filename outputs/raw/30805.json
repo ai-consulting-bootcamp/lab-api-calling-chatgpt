@@ -1,0 +1,15 @@
+{
+  "product_id": 30805,
+  "prompt": "Analyze the product image and create a compelling product listing.\n\nProduct Information:\n- Name: Fabindia Men Striped Green Shirt\n- Category: Apparel > Topwear > Shirts\n- Additional Info: Colour: Green; Gender: Men; Season: Summer; Usage: Ethnic\n\nCreate a professional product listing that includes:\n\n1. title: catchy, SEO-friendly, 60 characters max\n2. description: 150-200 words\n   - highlight key features and benefits\n   - use persuasive but honest language\n   - include details that are visible in the image\n3. features: 5-7 short bullet points\n4. keywords: 10-15 relevant SEO keywords, comma-separated\n\nRules:\n- Be specific about what you see: colours, shapes, patterns, design elements.\n- Mention a material only if it is visible in the image or given above. Do not invent\n  sizes, materials, brands or prices that are not provided.\n\nReturn JSON with exactly this structure:\n{\n    \"title\": \"Product title here\",\n    \"description\": \"Full description here\",\n    \"features\": [\"Feature 1\", \"Feature 2\"],\n    \"keywords\": \"keyword1, keyword2\"\n}",
+  "response_id": "chatcmpl-Er2cbcLJHKYPt2UQes9Vr2d5nebcr",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "finish_reason": "stop",
+  "raw_text": "{\n  \"title\": \"Fabindia Men Striped Green Ethnic Summer Shirt\",\n  \"description\": \"Elevate your summer wardrobe with the Fabindia Men Striped Green Shirt, designed for the modern man who appreciates ethnic style with a contemporary twist. This shirt features a sophisticated green base adorned with subtle vertical stripes, offering a refined and refreshing look perfect for warm weather. The full-sleeve design and classic collar enhance its versatile appeal, making it suitable for both casual outings and traditional occasions. Crafted to provide comfort and breathability during the summer season, this shirt promises a relaxed yet polished appearance. Its ethnic charm is ideal for those seeking a blend of culture and comfort in their daily wear. Pair it effortlessly with chinos or jeans for a stylish ethnic ensemble.\",\n  \"features\": [\n    \"Green base with elegant vertical stripes\",\n    \"Full sleeves with buttoned cuffs\",\n    \"Classic collar for a timeless look\",\n    \"Lightweight and breathable, ideal for summer\",\n    \"Ethnic styling suitable for casual and traditional wear\",\n    \"Men’s fit designed for comfort and style\",\n    \"Versatile for multiple occasions\"\n  ],\n  \"keywords\": \"Fabindia shirt, men striped shirt, green ethnic shirt, summer shirt men, ethnic topwear, casual men shirt, breathable shirt, full sleeve shirt men, traditional men shirt, men shirt green, summer ethnic wear, vertical striped shirt, men’s summer apparel, ethnic style shirt, Fabindia men wear\"\n}",
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 297,
+    "total_tokens": 584
+  },
+  "attempts": 1,
+  "latency_s": 5.26
+}

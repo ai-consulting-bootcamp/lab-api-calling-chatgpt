@@ -1,0 +1,15 @@
+{
+  "product_id": 29114,
+  "prompt": "Analyze the product image and create a compelling product listing.\n\nProduct Information:\n- Name: Puma Men Pack of 3 Socks\n- Category: Accessories > Socks > Socks\n- Additional Info: Colour: Navy Blue; Gender: Men; Season: Summer; Usage: Casual\n\nCreate a professional product listing that includes:\n\n1. title: catchy, SEO-friendly, 60 characters max\n2. description: 150-200 words\n   - highlight key features and benefits\n   - use persuasive but honest language\n   - include details that are visible in the image\n3. features: 5-7 short bullet points\n4. keywords: 10-15 relevant SEO keywords, comma-separated\n\nRules:\n- Be specific about what you see: colours, shapes, patterns, design elements.\n- Mention a material only if it is visible in the image or given above. Do not invent\n  sizes, materials, brands or prices that are not provided.\n\nReturn JSON with exactly this structure:\n{\n    \"title\": \"Product title here\",\n    \"description\": \"Full description here\",\n    \"features\": [\"Feature 1\", \"Feature 2\"],\n    \"keywords\": \"keyword1, keyword2\"\n}",
+  "response_id": "chatcmpl-Er2cnS2uvDwm2G0YwN3C2jhiaGzeG",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "finish_reason": "stop",
+  "raw_text": "{\n  \"title\": \"Puma Men’s Navy Blue Socks Pack of 3 – Summer Casual\",\n  \"description\": \"Upgrade your everyday essentials with the Puma Men Pack of 3 Socks in a classic navy blue shade. Perfectly designed for casual summer wear, these socks offer a comfortable fit that keeps your feet fresh all day long. The set includes three pairs, each featuring the iconic Puma logo on the cuff, adding a sporty touch to your look. Their breathable fabric and lightweight design make them ideal for warm weather, ensuring you stay comfortable whether at work or leisure. These socks are crafted for men who value both style and practicality, making them a versatile addition to your wardrobe. Elevate your sock game with this reliable, stylish pack from Puma.\",\n  \"features\": [\n    \"Pack of 3 socks in navy blue\",\n    \"Designed for men’s casual summer wear\",\n    \"Lightweight and breathable fabric\",\n    \"Iconic Puma logo on the cuff\",\n    \"Comfortable fit for all-day wear\",\n    \"Perfect for casual and everyday use\"\n  ],\n  \"keywords\": \"Puma socks, men’s socks, navy blue socks, summer socks, casual socks, pack of 3 socks, breathable socks, lightweight socks, Puma accessories, men’s summer wear, sports socks, comfortable socks, Puma logo socks\"\n}",
+  "usage": {
+    "prompt_tokens": 286,
+    "completion_tokens": 271,
+    "total_tokens": 557
+  },
+  "attempts": 1,
+  "latency_s": 4.05
+}

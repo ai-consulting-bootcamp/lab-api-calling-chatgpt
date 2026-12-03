@@ -1,0 +1,15 @@
+{
+  "product_id": 39386,
+  "prompt": "Analyze the product image and create a compelling product listing.\n\nProduct Information:\n- Name: Peter England Men Party Blue Jeans\n- Category: Apparel > Bottomwear > Jeans\n- Additional Info: Colour: Blue; Gender: Men; Season: Summer; Usage: Casual\n\nCreate a professional product listing that includes:\n\n1. title: catchy, SEO-friendly, 60 characters max\n2. description: 150-200 words\n   - highlight key features and benefits\n   - use persuasive but honest language\n   - include details that are visible in the image\n3. features: 5-7 short bullet points\n4. keywords: 10-15 relevant SEO keywords, comma-separated\n\nRules:\n- Be specific about what you see: colours, shapes, patterns, design elements.\n- Mention a material only if it is visible in the image or given above. Do not invent\n  sizes, materials, brands or prices that are not provided.\n\nReturn JSON with exactly this structure:\n{\n    \"title\": \"Product title here\",\n    \"description\": \"Full description here\",\n    \"features\": [\"Feature 1\", \"Feature 2\"],\n    \"keywords\": \"keyword1, keyword2\"\n}",
+  "response_id": "chatcmpl-Er2c7AUcOuu4BVeTyydbxa4gHA71R",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "finish_reason": "stop",
+  "raw_text": "{\n  \"title\": \"Peter England Men’s Blue Casual Party Jeans\",\n  \"description\": \"Step out in style with the Peter England Men Party Blue Jeans, designed to keep you comfortable and fashionable all summer long. These jeans feature a classic blue shade with a slightly faded wash, adding a trendy touch to your casual wardrobe. The slim-fit design contours perfectly to your legs, providing a modern and flattering silhouette. Crafted for everyday wear, these jeans are perfect for casual outings and party settings alike. The five-pocket style offers practicality without compromising on style, and the subtle stitching details enhance its overall appeal. Pair these jeans with your favorite t-shirt or shirt for a versatile and effortlessly cool look.\",\n  \"features\": [\n    \"Classic blue color with faded wash\",\n    \"Slim-fit design for a modern look\",\n    \"Five-pocket styling for convenience\",\n    \"Ideal for summer casual and party wear\",\n    \"Subtle stitching details enhance style\",\n    \"Durable fabric for everyday comfort\",\n    \"Designed specifically for men\"\n  ],\n  \"keywords\": \"Peter England jeans, men blue jeans, casual jeans for men, party wear jeans, slim fit jeans, summer jeans men, blue denim jeans, men’s bottomwear, casual party jeans, stylish men jeans, comfortable men jeans, Peter England bottomwear, men’s summer fashion, denim jeans men, trendy blue jeans\"\n}",
+  "usage": {
+    "prompt_tokens": 285,
+    "completion_tokens": 278,
+    "total_tokens": 563
+  },
+  "attempts": 1,
+  "latency_s": 5.59
+}

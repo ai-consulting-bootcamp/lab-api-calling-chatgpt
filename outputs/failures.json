@@ -1,0 +1,20 @@
+[
+  {
+    "product_id": "broken_missing",
+    "name": "Broken entry - missing image",
+    "image_path": "product_images\\no_such_file.jpg",
+    "stage": "image",
+    "error_type": "ImageError",
+    "message": "Image not found: product_images\\no_such_file.jpg",
+    "attempts": null
+  },
+  {
+    "product_id": "broken_corrupt",
+    "name": "Broken entry - corrupt image",
+    "image_path": "product_images\\corrupt_test.jpg",
+    "stage": "image",
+    "error_type": "ImageError",
+    "message": "Image is corrupted or unreadable: product_images\\corrupt_test.jpg (UnidentifiedImageError)",
+    "attempts": null
+  }
+]

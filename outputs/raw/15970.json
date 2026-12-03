@@ -1,0 +1,15 @@
+{
+  "product_id": 15970,
+  "prompt": "Analyze the product image and create a compelling product listing.\n\nProduct Information:\n- Name: Turtle Check Men Navy Blue Shirt\n- Category: Apparel > Topwear > Shirts\n- Additional Info: Colour: Navy Blue; Gender: Men; Season: Fall; Usage: Casual\n\nCreate a professional product listing that includes:\n\n1. title: catchy, SEO-friendly, 60 characters max\n2. description: 150-200 words\n   - highlight key features and benefits\n   - use persuasive but honest language\n   - include details that are visible in the image\n3. features: 5-7 short bullet points\n4. keywords: 10-15 relevant SEO keywords, comma-separated\n\nRules:\n- Be specific about what you see: colours, shapes, patterns, design elements.\n- Mention a material only if it is visible in the image or given above. Do not invent\n  sizes, materials, brands or prices that are not provided.\n\nReturn JSON with exactly this structure:\n{\n    \"title\": \"Product title here\",\n    \"description\": \"Full description here\",\n    \"features\": [\"Feature 1\", \"Feature 2\"],\n    \"keywords\": \"keyword1, keyword2\"\n}",
+  "response_id": "chatcmpl-Er2c0gax5yxNQZIKjvJzx2UKwurud",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "finish_reason": "stop",
+  "raw_text": "{\n  \"title\": \"Turtle Check Men Navy Blue Casual Shirt for Fall\",\n  \"description\": \"Elevate your casual wardrobe with the Turtle Check Men Navy Blue Shirt, designed for the modern man who values style and comfort. Featuring a classic checkered pattern in navy blue and white, this shirt brings a timeless look perfect for fall outings and everyday wear. The button-down front and crisp collar add a touch of sophistication while maintaining a relaxed vibe. Crafted for casual use, it pairs effortlessly with jeans or chinos, making it a versatile staple for your topwear collection. Its long sleeves offer added warmth for cooler weather, ensuring you stay comfortable without compromising style. Whether you're heading to a casual meet-up or a relaxed office day, this shirt blends functionality with fashion seamlessly.\",\n  \"features\": [\n    \"Classic navy blue and white checkered pattern\",\n    \"Button-down front with crisp collar\",\n    \"Long sleeves ideal for fall season\",\n    \"Casual design suitable for everyday wear\",\n    \"Versatile pairing with jeans or chinos\",\n    \"Comfortable fit tailored for men\",\n    \"Durable fabric for lasting use\"\n  ],\n  \"keywords\": \"men's navy blue shirt, checkered shirt men, casual men's shirt, fall shirt men, long sleeve shirt men, button-down shirt, men's topwear, casual check shirt, men's fall apparel, navy check shirt, men's casual top, fall fashion men, men's shirt for fall, comfortable men's shirt, stylish men's shirt\"\n}",
+  "usage": {
+    "prompt_tokens": 286,
+    "completion_tokens": 300,
+    "total_tokens": 586
+  },
+  "attempts": 1,
+  "latency_s": 5.26
+}

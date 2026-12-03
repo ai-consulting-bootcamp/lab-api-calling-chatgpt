@@ -1,0 +1,15 @@
+{
+  "product_id": 1855,
+  "prompt": "Analyze the product image and create a compelling product listing.\n\nProduct Information:\n- Name: Inkfruit Mens Chain Reaction T-shirt\n- Category: Apparel > Topwear > Tshirts\n- Additional Info: Colour: Grey; Gender: Men; Season: Summer; Usage: Casual\n\nCreate a professional product listing that includes:\n\n1. title: catchy, SEO-friendly, 60 characters max\n2. description: 150-200 words\n   - highlight key features and benefits\n   - use persuasive but honest language\n   - include details that are visible in the image\n3. features: 5-7 short bullet points\n4. keywords: 10-15 relevant SEO keywords, comma-separated\n\nRules:\n- Be specific about what you see: colours, shapes, patterns, design elements.\n- Mention a material only if it is visible in the image or given above. Do not invent\n  sizes, materials, brands or prices that are not provided.\n\nReturn JSON with exactly this structure:\n{\n    \"title\": \"Product title here\",\n    \"description\": \"Full description here\",\n    \"features\": [\"Feature 1\", \"Feature 2\"],\n    \"keywords\": \"keyword1, keyword2\"\n}",
+  "response_id": "chatcmpl-Er2cWRtlXAdpvdOjjt1WQeSxZEzE0",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "finish_reason": "stop",
+  "raw_text": "{\n  \"title\": \"Inkfruit Men's Grey Chain Reaction Casual T-Shirt\",\n  \"description\": \"Stay cool and stylish this summer with the Inkfruit Men's Chain Reaction T-shirt, designed for casual comfort and everyday wear. This grey t-shirt features a bold orange and black chain graphic on the chest, adding a modern and edgy touch to your wardrobe. Crafted specifically for men, it offers a relaxed fit that pairs perfectly with jeans or shorts for effortless style. The lightweight fabric ensures breathability, making it ideal for warm weather. Whether you're heading out for a casual day or lounging at home, this t-shirt combines trendy design with practical comfort, making it a must-have for your summer apparel collection.\",\n  \"features\": [\n    \"Bold orange and black chain graphic on front\",\n    \"Classic grey color for versatile styling\",\n    \"Designed for men's casual wear\",\n    \"Lightweight and breathable for summer comfort\",\n    \"Relaxed fit for all-day ease\",\n    \"Short sleeves perfect for warm weather\",\n    \"Durable fabric for long-lasting use\"\n  ],\n  \"keywords\": \"Inkfruit, men's t-shirt, grey t-shirt, casual t-shirt, summer wear, chain graphic tee, men's topwear, breathable t-shirt, relaxed fit t-shirt, men's casual fashion, summer t-shirt, lightweight t-shirt, stylish men's tee, graphic t-shirt, casual summer top\"\n}",
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 279,
+    "total_tokens": 566
+  },
+  "attempts": 1,
+  "latency_s": 4.41
+}

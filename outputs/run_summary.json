@@ -1,0 +1,10 @@
+{
+  "run_at": "2026-12-03T15:03:12+00:00",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "products_total": 12,
+  "succeeded": 10,
+  "failed": 2,
+  "listings_with_quality_warnings": 10,
+  "total_tokens": 5684,
+  "duration_s": 59.6
+}
