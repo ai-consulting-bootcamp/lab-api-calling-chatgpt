@@ -23,6 +23,14 @@ Result: the printed prompt has `Name: Turtle Check Men Navy Blue Shirt` and `Cat
 
 ![Step 4 output: the printed prompt for product 0](proof_images/step4_prompt.png)
 
+Run: Step 5 code cells in `apicalling_chatgpt.ipynb`. I created the client with `load_dotenv` and `OpenAI(api_key=os.getenv("OPENAI_API_KEY"))`. The key is in a `.env` file outside the repo, and I only printed `os.getenv("OPENAI_API_KEY") is not None` to check it. I wrote `generate_listing(row)`, which sends the prompt and the base64 image of one product to `gpt-4o` with `client.responses.create`. I ran it once, for product 0 only, and printed `response.output_text` and `response.usage`. Then I wrote `parse_listing(text)` to turn the answer into a dictionary.
+
+Result (first run, shown in the screenshot): the call worked. Usage: 482 input tokens, 257 output tokens, 739 in total, which is about half a cent at gpt-4o list prices. The model answered with JSON inside a ```json code fence, so `parse_listing` removes the fence and then uses `json.loads`. The parsed listing has the title "Stylish Turtle Check Navy Blue Men's Shirt" (43 characters), 7 features and a description of 97 words. The prompt asked for 150 to 200 words, so the model did not follow the length instruction.
+
+Second run: when I used Restart and Run All, the API was called again and the answer was different. The title became "Stylish Navy Blue Checkered Men's Shirt", the description had 110 words and the usage was 756 tokens (482 in, 274 out). The output saved in the notebook is from this second run. The same prompt and image do not give the same answer twice, and the description was too short in both runs.
+
+![Step 5 output (first run): API answer, token usage and parsed values](proof_images/step5_api_call.png)
+
 ## 3. Final output
 
 
@@ -31,7 +39,11 @@ Problem: when I ran the loading cell first in a new kernel, it printed `name 'lo
 
 Limitation: the dataset has no price column, so the prices I generated in Step 2 are not real. I removed the price from the prompt in Step 4, so the generated listings do not contain a price. If a real price list exists, the function would need a `price` parameter again.
 
+Limitation (Step 5): the model does not always follow the prompt. The description has 97 words, but I asked for 150 to 200. The model also invents details it cannot see in a 60 x 80 pixel image, such as "premium cotton fabric" and "button-down design". A listing like this needs a human check before publishing. The answer also came with a ```json fence, so `json.loads` on the raw text would fail. `parse_listing` only removes a fence that starts with exactly ```json.
+
 Limitation (Step 3): the images are very small, 60 x 80 pixels (1,789 bytes for `product_0.jpg`). The model will see the product type and the main colors, but probably not fine details such as logos or fabric. The listings may be less specific than with larger images.
 
 ## 5. One reusable rule for my next lab
 If a notebook says `name 'x' is not defined`, run the import cell first, or restart the kernel and run all cells from the top.
+
+Run All calls the API again and costs money, and the answer is different each time. Before I use it, I check that the cells with API calls are limited to one or two products, and I keep a screenshot of the run I describe in my notes.
