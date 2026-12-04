@@ -1,0 +1,33 @@
+{
+    "product_id": 15970,
+    "optimized_prompt": "Write an SEO-friendly e-commerce listing from the image\nand verified product metadata.\n\nProduct: Turtle Check Men Navy Blue Shirt\nPrice: $29.99\nCategory: Apparel\nDetails: Article type: Shirts; Color: Navy Blue; Gender: Men; Usage: Casual; Price source: Simulated\n\nRequirements:\n- Title: maximum 60 characters.\n- Description: 150-200 words.\n- Features: 5-7 items.\n- SEO keywords: 10-15, comma-separated.\n\nUse only supported product facts.\nDo not invent materials, dimensions, certifications,\nor performance claims.\nDo not present simulated prices as verified retail prices.\n\nReturn valid JSON with title, description,\nfeatures and keywords.",
+    "generated_listing": {
+        "title": "Men's Navy Blue Checkered Casual Shirt",
+        "description": "Elevate your casual wardrobe with the Turtle Check Men Navy Blue Shirt, perfect for any relaxed outing. Designed for men who appreciate style and comfort, this navy blue shirt features an attractive checkered pattern that adds a contemporary flair to classic casual looks. It's an ideal choice for daily wear or casual gatherings, where effortless style meets unmatched comfort. This versatile shirt promises to become a staple piece in your wardrobe, making it easy to pair with jeans or chinos for a laid-back yet fashionable ensemble. Discover comfort in style with this essential addition.",
+        "features": [
+            "Attractive navy blue checkered design",
+            "Perfect for casual outings",
+            "Versatile and easy to pair with jeans or chinos",
+            "Designed for men's casual wear",
+            "Comfortable fit for all-day wear"
+        ],
+        "keywords": "men's shirt, navy blue shirt, checkered shirt, casual outfit, men's fashion, everyday wear, stylish men's shirt, men's casual shirt, blue check shirt, men's apparel, comfortable men's wear, versatile men's shirt, wardrobe staples, fashion for men, casual men's shirt"
+    },
+    "validation": {
+        "Title length valid": true,
+        "Description length valid": false,
+        "Feature count valid": true,
+        "Keyword count valid": true
+    },
+    "api_usage": {
+        "model": "gpt-4o-2024-08-06",
+        "input_tokens": 484,
+        "output_tokens": 218,
+        "total_tokens": 702
+    },
+    "estimated_cost": {
+        "input_cost_usd": 0.00121,
+        "output_cost_usd": 0.00218,
+        "total_cost_usd": 0.00339
+    }
+}

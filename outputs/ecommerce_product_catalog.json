@@ -1,0 +1,293 @@
+{
+    "platform": "Shopify",
+    "currency": "USD",
+    "environment": "Demonstration",
+    "products": [
+        {
+            "product_id": "PRD-15970",
+            "dataset_id": 15970,
+            "sku": "APP-15970",
+            "handle": "prd-15970",
+            "original_name": "Turtle Check Men Navy Blue Shirt",
+            "product_type": "Apparel",
+            "price": 29.99,
+            "price_source": "Simulated",
+            "status": "DRAFT",
+            "image_path": "product_images/15970.jpg",
+            "listing_variations": [
+                {
+                    "listing_id": "PRD-15970-Standard",
+                    "style": "Standard",
+                    "title": "Stylish Turtle Check Navy Blue Men's Shirt",
+                    "description": "Elevate your casual wardrobe with the Turtle Check Men Navy Blue Shirt, a perfect blend of style and comfort. Featuring a classic check pattern in striking navy blue, this shirt offers a versatile design that's ideal for any casual outing. Its relaxed fit ensures all-day comfort, making it a staple for the modern man. The shirt's crisp collar and button-up front provide a polished look, while the soft fabric promises a comfortable wear. Whether you're heading out for a casual lunch or an informal meet-up, this shirt will ensure you step out in style and confidence. Pair it with your favorite jeans or chinos for a complete look that's sure to impress. This shirt is designed to be both fashionable and functional, making it a must-have addition to any man's apparel collection.",
+                    "description_html": "<p>Elevate your casual wardrobe with the Turtle Check Men Navy Blue Shirt, a perfect blend of style and comfort. Featuring a classic check pattern in striking navy blue, this shirt offers a versatile design that&#x27;s ideal for any casual outing. Its relaxed fit ensures all-day comfort, making it a staple for the modern man. The shirt&#x27;s crisp collar and button-up front provide a polished look, while the soft fabric promises a comfortable wear. Whether you&#x27;re heading out for a casual lunch or an informal meet-up, this shirt will ensure you step out in style and confidence. Pair it with your favorite jeans or chinos for a complete look that&#x27;s sure to impress. This shirt is designed to be both fashionable and functional, making it a must-have addition to any man&#x27;s apparel collection.</p><h3>Key Features</h3><ul><li>Classic check pattern</li><li>Elegant navy blue color</li><li>Comfortable casual fit</li><li>Crisp collar design</li><li>Button-up front</li><li>Versatile for various occasions</li><li>Soft and breathable fabric</li></ul>",
+                    "features": [
+                        "Classic check pattern",
+                        "Elegant navy blue color",
+                        "Comfortable casual fit",
+                        "Crisp collar design",
+                        "Button-up front",
+                        "Versatile for various occasions",
+                        "Soft and breathable fabric"
+                    ],
+                    "seo_keywords": "men's shirts, navy blue shirt, check pattern shirt, casual men's wear, stylish men's shirts, Turtle Check shirt, button-up shirt, men's fashion, comfortable men's clothing, trendy men's shirt, men's checked shirt, versatile men's shirt, soft fabric, relaxed fit shirt, casual shirt for men",
+                    "validation": {
+                        "Title length valid": true,
+                        "Description length valid": false,
+                        "Feature count valid": true,
+                        "Keyword count valid": true
+                    },
+                    "requires_review": true
+                },
+                {
+                    "listing_id": "PRD-15970-A_formal",
+                    "style": "A_formal",
+                    "title": "Stylish Navy Blue Check Shirt for Men",
+                    "description": "Elevate your casual wardrobe with the Turtle Check Men Navy Blue Shirt, designed for the modern man who values both style and comfort. This versatile shirt features a classic check pattern in rich navy blue, perfect for any casual outing or relaxed workplace setting. Crafted with attention to detail, it boasts a regular fit that flatters any body type. The soft fabric ensures all-day comfort, while the sharp collar adds a touch of sophistication. Pair it with jeans for a relaxed look or chinos for a more polished ensemble. Experience effortless style and timeless appeal with this essential piece in your closet.",
+                    "description_html": "<p>Elevate your casual wardrobe with the Turtle Check Men Navy Blue Shirt, designed for the modern man who values both style and comfort. This versatile shirt features a classic check pattern in rich navy blue, perfect for any casual outing or relaxed workplace setting. Crafted with attention to detail, it boasts a regular fit that flatters any body type. The soft fabric ensures all-day comfort, while the sharp collar adds a touch of sophistication. Pair it with jeans for a relaxed look or chinos for a more polished ensemble. Experience effortless style and timeless appeal with this essential piece in your closet.</p><h3>Key Features</h3><ul><li>Classic navy blue check pattern</li><li>Regular fit for comfort and style</li><li>Soft and breathable fabric</li><li>Button-down front</li><li>Sharp, sophisticated collar</li><li>Suitable for casual and semi-formal occasions</li><li>Versatile styling options</li></ul>",
+                    "features": [
+                        "Classic navy blue check pattern",
+                        "Regular fit for comfort and style",
+                        "Soft and breathable fabric",
+                        "Button-down front",
+                        "Sharp, sophisticated collar",
+                        "Suitable for casual and semi-formal occasions",
+                        "Versatile styling options"
+                    ],
+                    "seo_keywords": "men's fashion, navy blue shirt, casual shirt, checkered shirt, stylish men's shirt, button-down shirt, comfortable men's wear, casual wear for men, men's apparel, trendy men's shirts",
+                    "validation": {
+                        "Title length valid": true,
+                        "Description length valid": false,
+                        "Feature count valid": true,
+                        "Keyword count valid": true
+                    },
+                    "requires_review": true
+                },
+                {
+                    "listing_id": "PRD-15970-B_casual",
+                    "style": "B_casual",
+                    "title": "Stylish Navy Blue Men's Checkered Shirt",
+                    "description": "Elevate your casual wardrobe with our Turtle Check Men Navy Blue Shirt, a perfect blend of style and comfort designed for the modern man. This shirt features a classic checkered pattern in navy blue, creating a timeless and versatile look that's ideal for any casual outing. The button-down design and neatly tailored fit offer a polished appearance while being comfortable enough for everyday wear. Whether you're heading to a casual lunch or going for a relaxed night out, this shirt ensures you look effortlessly stylish. Pair it with your favorite jeans or chinos for a complete look that exudes confidence and contemporary style. Embrace your casual side with a touch of sophistication.",
+                    "description_html": "<p>Elevate your casual wardrobe with our Turtle Check Men Navy Blue Shirt, a perfect blend of style and comfort designed for the modern man. This shirt features a classic checkered pattern in navy blue, creating a timeless and versatile look that&#x27;s ideal for any casual outing. The button-down design and neatly tailored fit offer a polished appearance while being comfortable enough for everyday wear. Whether you&#x27;re heading to a casual lunch or going for a relaxed night out, this shirt ensures you look effortlessly stylish. Pair it with your favorite jeans or chinos for a complete look that exudes confidence and contemporary style. Embrace your casual side with a touch of sophistication.</p><h3>Key Features</h3><ul><li>Classic navy blue checkered pattern</li><li>Comfortable and breathable fabric</li><li>Casual button-down design</li><li>Tailored fit for a polished look</li><li>Versatile style, pairs with jeans or chinos</li><li>Perfect for casual outings</li></ul>",
+                    "features": [
+                        "Classic navy blue checkered pattern",
+                        "Comfortable and breathable fabric",
+                        "Casual button-down design",
+                        "Tailored fit for a polished look",
+                        "Versatile style, pairs with jeans or chinos",
+                        "Perfect for casual outings"
+                    ],
+                    "seo_keywords": "men's shirt, navy blue shirt, checkered shirt, casual shirt, men's apparel, button-down shirt, stylish men's shirt, comfortable shirt, tailored fit, versatile shirt, modern men's fashion, casual wear",
+                    "validation": {
+                        "Title length valid": true,
+                        "Description length valid": false,
+                        "Feature count valid": true,
+                        "Keyword count valid": true
+                    },
+                    "requires_review": true
+                },
+                {
+                    "listing_id": "PRD-15970-C_technical",
+                    "style": "C_technical",
+                    "title": "Turtle Check Men Navy Blue Casual Shirt",
+                    "description": "Elevate your casual wardrobe with the Turtle Check Men Navy Blue Shirt, a perfect blend of style and comfort tailored for the modern man. This shirt features a classic check pattern that effortlessly combines navy blue shades with contrasting elements, making it an ideal choice for various casual occasions. The shirt is designed with a standard collar and buttoned front, offering versatility and ease of wear. Crafted for durability and ease of maintenance, this shirt ensures you stay stylish with minimal effort. Whether you're out for a casual outing or meeting friends, the Turtle Check Men Navy Blue Shirt promises to add a touch of sophistication and freshness to your look.",
+                    "description_html": "<p>Elevate your casual wardrobe with the Turtle Check Men Navy Blue Shirt, a perfect blend of style and comfort tailored for the modern man. This shirt features a classic check pattern that effortlessly combines navy blue shades with contrasting elements, making it an ideal choice for various casual occasions. The shirt is designed with a standard collar and buttoned front, offering versatility and ease of wear. Crafted for durability and ease of maintenance, this shirt ensures you stay stylish with minimal effort. Whether you&#x27;re out for a casual outing or meeting friends, the Turtle Check Men Navy Blue Shirt promises to add a touch of sophistication and freshness to your look.</p><h3>Key Features</h3><ul><li>Classic navy blue check pattern</li><li>Standard collar design</li><li>Buttoned front for versatile styling</li><li>Casual fit ideal for everyday wear</li><li>Durable and easy-to-maintain fabric</li><li>Works well with various casual bottoms</li></ul>",
+                    "features": [
+                        "Classic navy blue check pattern",
+                        "Standard collar design",
+                        "Buttoned front for versatile styling",
+                        "Casual fit ideal for everyday wear",
+                        "Durable and easy-to-maintain fabric",
+                        "Works well with various casual bottoms"
+                    ],
+                    "seo_keywords": "men's shirt, navy blue shirt, casual wear, check pattern shirt, men's fashion, stylish shirt, buttoned shirt, modern casual shirt, fashionable men's shirt, turtle shirt, men's apparel, everyday shirt, durable men's shirt, collar shirt",
+                    "validation": {
+                        "Title length valid": true,
+                        "Description length valid": false,
+                        "Feature count valid": true,
+                        "Keyword count valid": true
+                    },
+                    "requires_review": true
+                },
+                {
+                    "listing_id": "PRD-15970-D_young_adults",
+                    "style": "D_young_adults",
+                    "title": "Trendy Turtle Check Navy Blue Men's Shirt",
+                    "description": "Step up your style game with the Turtle Check Men Navy Blue Shirt, designed perfectly for casual outings. This fashionable piece features a trendy check pattern that effortlessly combines classic charm with modern appeal. The vibrant navy blue color is both versatile and stylish, making it a must-have in any wardrobe.\n\nCrafted for comfort and ease, this shirt suits any casual occasion with its breathable fabric and relaxed fit. Whether you're out for brunch or enjoying a laid-back evening with friends, this shirt ensures you look sharp and feel comfortable. Its classic collar and button-up design add a touch of sophistication, while the checks provide just the right amount of flair.\n\nSo why settle for ordinary when you can turn heads with this eye-catching shirt? Embrace your style, make a statement, and experience unparalleled comfort with every wear.",
+                    "description_html": "<p>Step up your style game with the Turtle Check Men Navy Blue Shirt, designed perfectly for casual outings. This fashionable piece features a trendy check pattern that effortlessly combines classic charm with modern appeal. The vibrant navy blue color is both versatile and stylish, making it a must-have in any wardrobe.\n\nCrafted for comfort and ease, this shirt suits any casual occasion with its breathable fabric and relaxed fit. Whether you&#x27;re out for brunch or enjoying a laid-back evening with friends, this shirt ensures you look sharp and feel comfortable. Its classic collar and button-up design add a touch of sophistication, while the checks provide just the right amount of flair.\n\nSo why settle for ordinary when you can turn heads with this eye-catching shirt? Embrace your style, make a statement, and experience unparalleled comfort with every wear.</p><h3>Key Features</h3><ul><li>Trendy check pattern</li><li>Vibrant navy blue color</li><li>Comfortable casual wear</li><li>Classic collar design</li><li>Button-up style</li><li>Versatile styling options</li><li>Relaxed fit</li></ul>",
+                    "features": [
+                        "Trendy check pattern",
+                        "Vibrant navy blue color",
+                        "Comfortable casual wear",
+                        "Classic collar design",
+                        "Button-up style",
+                        "Versatile styling options",
+                        "Relaxed fit"
+                    ],
+                    "seo_keywords": "men's fashion, casual shirt, check pattern, navy blue shirt, trendy apparel, comfortable shirt, stylish menswear, summer fashion, casual wear, versatile outfit, fashion shirts",
+                    "validation": {
+                        "Title length valid": true,
+                        "Description length valid": false,
+                        "Feature count valid": true,
+                        "Keyword count valid": true
+                    },
+                    "requires_review": true
+                }
+            ]
+        },
+        {
+            "product_id": "PRD-21379",
+            "dataset_id": 21379,
+            "sku": "APP-21379",
+            "handle": "prd-21379",
+            "original_name": "Manchester United Men Solid Black Track Pants",
+            "product_type": "Apparel",
+            "price": 29.99,
+            "price_source": "Simulated",
+            "status": "DRAFT",
+            "image_path": "product_images/21379.jpg",
+            "listing_variations": [
+                {
+                    "listing_id": "PRD-21379-Standard",
+                    "style": "Standard",
+                    "title": "Manchester United Black Men's Track Pants",
+                    "description": "Elevate your casual wear with the Manchester United Men Solid Black Track Pants, perfect for fans and fashion enthusiasts alike. Crafted for comfort and style, these track pants boast a sleek black design highlighted by the iconic Manchester United emblem. Ideal for everyday wear, whether you're lounging at home or heading out for a casual outing, these pants offer a versatile addition to your wardrobe. The elastic waistband provides a snug fit, while the breathable fabric ensures comfort throughout the day. Show your support for the Red Devils in style and embrace the perfect blend of comfort and club pride.",
+                    "description_html": "<p>Elevate your casual wear with the Manchester United Men Solid Black Track Pants, perfect for fans and fashion enthusiasts alike. Crafted for comfort and style, these track pants boast a sleek black design highlighted by the iconic Manchester United emblem. Ideal for everyday wear, whether you&#x27;re lounging at home or heading out for a casual outing, these pants offer a versatile addition to your wardrobe. The elastic waistband provides a snug fit, while the breathable fabric ensures comfort throughout the day. Show your support for the Red Devils in style and embrace the perfect blend of comfort and club pride.</p><h3>Key Features</h3><ul><li>Solid black color with Manchester United emblem</li><li>Comfortable elastic waistband</li><li>Breathable fabric for all-day wear</li><li>Versatile style for casual outings</li><li>Available in men&#x27;s sizes</li><li>Perfect for Manchester United fans</li><li>Ideal for leisure and sports activities</li></ul>",
+                    "features": [
+                        "Solid black color with Manchester United emblem",
+                        "Comfortable elastic waistband",
+                        "Breathable fabric for all-day wear",
+                        "Versatile style for casual outings",
+                        "Available in men's sizes",
+                        "Perfect for Manchester United fans",
+                        "Ideal for leisure and sports activities"
+                    ],
+                    "seo_keywords": "Manchester United, black track pants, men's apparel, casual wear, sportswear, Manchester United fans, comfortable track pants, breathable pants, elastic waistband, men's fashion, Man Utd, Red Devils, leisure pants, sports activities, football wear",
+                    "validation": {
+                        "Title length valid": true,
+                        "Description length valid": false,
+                        "Feature count valid": true,
+                        "Keyword count valid": true
+                    },
+                    "requires_review": true
+                }
+            ]
+        },
+        {
+            "product_id": "PRD-39386",
+            "dataset_id": 39386,
+            "sku": "APP-39386",
+            "handle": "prd-39386",
+            "original_name": "Peter England Men Party Blue Jeans",
+            "product_type": "Apparel",
+            "price": 29.99,
+            "price_source": "Simulated",
+            "status": "DRAFT",
+            "image_path": "product_images/39386.jpg",
+            "listing_variations": [
+                {
+                    "listing_id": "PRD-39386-Standard",
+                    "style": "Standard",
+                    "title": "Peter England Men's Blue Party Jeans",
+                    "description": "Elevate your style with the Peter England Men's Blue Party Jeans, the perfect blend of comfort and trend-setting fashion. Designed for the modern man, these jeans boast a rich blue hue that complements any casual ensemble. Whether you're headed for a relaxed day out or a lively night on the town, their versatile look transitions effortlessly. The high-quality fabric ensures durability, while the tailored fit accentuates your frame, providing a sleek silhouette. Enjoy the blend of fashion and functionality with these jeans that promise not just to meet but exceed your style expectations. Their stylish cut and refined stitching add a touch of sophistication, making them a must-have in every wardrobe.",
+                    "description_html": "<p>Elevate your style with the Peter England Men&#x27;s Blue Party Jeans, the perfect blend of comfort and trend-setting fashion. Designed for the modern man, these jeans boast a rich blue hue that complements any casual ensemble. Whether you&#x27;re headed for a relaxed day out or a lively night on the town, their versatile look transitions effortlessly. The high-quality fabric ensures durability, while the tailored fit accentuates your frame, providing a sleek silhouette. Enjoy the blend of fashion and functionality with these jeans that promise not just to meet but exceed your style expectations. Their stylish cut and refined stitching add a touch of sophistication, making them a must-have in every wardrobe.</p><h3>Key Features</h3><ul><li>Rich blue color for versatile styling</li><li>Comfort fit perfect for casual outings</li><li>High-quality fabric for durability</li><li>Stylish cut with refined stitching</li><li>Tailored fit accentuates the silhouette</li><li>Perfect for day and night outings</li><li>Designed for modern men</li></ul>",
+                    "features": [
+                        "Rich blue color for versatile styling",
+                        "Comfort fit perfect for casual outings",
+                        "High-quality fabric for durability",
+                        "Stylish cut with refined stitching",
+                        "Tailored fit accentuates the silhouette",
+                        "Perfect for day and night outings",
+                        "Designed for modern men"
+                    ],
+                    "seo_keywords": "Peter England, men's jeans, blue jeans, party jeans, casual wear, men's fashion, stylish jeans, trendy jeans, high-quality jeans, comfortable jeans, durable jeans, men's apparel, versatile jeans",
+                    "validation": {
+                        "Title length valid": true,
+                        "Description length valid": false,
+                        "Feature count valid": true,
+                        "Keyword count valid": true
+                    },
+                    "requires_review": true
+                }
+            ]
+        },
+        {
+            "product_id": "PRD-53759",
+            "dataset_id": 53759,
+            "sku": "APP-53759",
+            "handle": "prd-53759",
+            "original_name": "Puma Men Grey T-shirt",
+            "product_type": "Apparel",
+            "price": 29.99,
+            "price_source": "Simulated",
+            "status": "DRAFT",
+            "image_path": "product_images/53759.jpg",
+            "listing_variations": [
+                {
+                    "listing_id": "PRD-53759-Standard",
+                    "style": "Standard",
+                    "title": "Puma Men's Casual Grey T-shirt – Stylish Comfort",
+                    "description": "Elevate your casual wardrobe with the Puma Men's Grey T-shirt, designed to provide both comfort and style for everyday wear. This sleek grey t-shirt is ideal for men who appreciate a blend of classic design and modern flair. Its versatile color pairs effortlessly with jeans or shorts, making it a perfect choice for any casual outing. The t-shirt features a subtle Puma logo on the chest, adding a touch of sporty elegance. Made with quality materials, it ensures a soft and breathable fit, keeping you comfortable all day long. Whether you're heading out for a casual day with friends or enjoying some downtime at home, this t-shirt is your go-to option for easy, relaxed style.",
+                    "description_html": "<p>Elevate your casual wardrobe with the Puma Men&#x27;s Grey T-shirt, designed to provide both comfort and style for everyday wear. This sleek grey t-shirt is ideal for men who appreciate a blend of classic design and modern flair. Its versatile color pairs effortlessly with jeans or shorts, making it a perfect choice for any casual outing. The t-shirt features a subtle Puma logo on the chest, adding a touch of sporty elegance. Made with quality materials, it ensures a soft and breathable fit, keeping you comfortable all day long. Whether you&#x27;re heading out for a casual day with friends or enjoying some downtime at home, this t-shirt is your go-to option for easy, relaxed style.</p><h3>Key Features</h3><ul><li>Classic grey color for versatile styling</li><li>Subtle Puma logo for a sporty touch</li><li>Soft, breathable material for comfort</li><li>Ideal for casual wear and easy pairing</li><li>Designed for a relaxed, comfortable fit</li></ul>",
+                    "features": [
+                        "Classic grey color for versatile styling",
+                        "Subtle Puma logo for a sporty touch",
+                        "Soft, breathable material for comfort",
+                        "Ideal for casual wear and easy pairing",
+                        "Designed for a relaxed, comfortable fit"
+                    ],
+                    "seo_keywords": "Puma t-shirt, men's casual wear, grey t-shirt, stylish men's shirts, casual apparel for men, Puma clothing, men's fashion tops, comfortable t-shirts, everyday wear, breathable shirts, sporty men's t-shirt, casual outfits, versatile men's clothing, quality men’s t-shirt, Puma casual t-shirts",
+                    "validation": {
+                        "Title length valid": true,
+                        "Description length valid": false,
+                        "Feature count valid": true,
+                        "Keyword count valid": true
+                    },
+                    "requires_review": true
+                }
+            ]
+        },
+        {
+            "product_id": "PRD-59263",
+            "dataset_id": 59263,
+            "sku": "ACC-59263",
+            "handle": "prd-59263",
+            "original_name": "Titan Women Silver Watch",
+            "product_type": "Accessories",
+            "price": 39.99,
+            "price_source": "Simulated",
+            "status": "DRAFT",
+            "image_path": "product_images/59263.jpg",
+            "listing_variations": [
+                {
+                    "listing_id": "PRD-59263-Standard",
+                    "style": "Standard",
+                    "title": "Titan Women's Elegant Silver Watch",
+                    "description": "Enhance your everyday style with the Titan Women's Silver Watch, a perfect blend of elegance and functionality. Crafted for the modern woman, this exquisite timepiece features a sleek silver design that complements any casual ensemble. With its minimalist face and well-defined hour markers, timekeeping is both easy and stylish. Whether you're heading to a lunch with friends or a meeting at work, this watch is your ultimate accessory for every occasion. The durable stainless steel strap offers a comfortable fit, while its reliable movement ensures accurate timekeeping. Elevate your everyday look with a watch that speaks sophistication and simplicity.",
+                    "description_html": "<p>Enhance your everyday style with the Titan Women&#x27;s Silver Watch, a perfect blend of elegance and functionality. Crafted for the modern woman, this exquisite timepiece features a sleek silver design that complements any casual ensemble. With its minimalist face and well-defined hour markers, timekeeping is both easy and stylish. Whether you&#x27;re heading to a lunch with friends or a meeting at work, this watch is your ultimate accessory for every occasion. The durable stainless steel strap offers a comfortable fit, while its reliable movement ensures accurate timekeeping. Elevate your everyday look with a watch that speaks sophistication and simplicity.</p><h3>Key Features</h3><ul><li>Sleek silver-tone finish</li><li>Minimalist dial design</li><li>Stainless steel strap for durability</li><li>Comfortable fit for all-day wear</li><li>Reliable timekeeping mechanism</li><li>Versatile style for casual occasions</li><li>Designed for modern women</li></ul>",
+                    "features": [
+                        "Sleek silver-tone finish",
+                        "Minimalist dial design",
+                        "Stainless steel strap for durability",
+                        "Comfortable fit for all-day wear",
+                        "Reliable timekeeping mechanism",
+                        "Versatile style for casual occasions",
+                        "Designed for modern women"
+                    ],
+                    "seo_keywords": "Titan watch, women's silver watch, elegant timepiece, casual ladies watch, silver wristwatch, Titan accessories, women's casual watch, stainless steel watch, minimalist watch, stylish women's watch, affordable women's watch, Titan silver, fashion accessory, modern woman's watch, ladies watch casual",
+                    "validation": {
+                        "Title length valid": true,
+                        "Description length valid": false,
+                        "Feature count valid": true,
+                        "Keyword count valid": true
+                    },
+                    "requires_review": true
+                }
+            ]
+        }
+    ],
+    "summary": {
+        "total_products": 5,
+        "total_listing_variations": 9
+    }
+}

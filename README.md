@@ -19,3 +19,11 @@ This repository contains everything you need for this lab.
 - Keep this repository scoped to this lab only — no unrelated projects or personal files.
 - Use clear, descriptive filenames.
 - Remove secrets, API keys, and tokens before committing.
+
+## Completed Lab Submission
+
+- [lab_proof.md](./lab_proof.md) — Primary reviewer entry point
+- [product_listing_generator.ipynb](./product_listing_generator.ipynb) — Complete implementation
+- [PROJECT_README.md](./PROJECT_README.md) — Project documentation
+- [app.py](./app.py) — Streamlit application
+- [requirements.txt](./requirements.txt) — Python dependencies

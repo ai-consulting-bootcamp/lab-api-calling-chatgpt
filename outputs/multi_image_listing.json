@@ -1,0 +1,37 @@
+{
+    "product_id": 15970,
+    "original_name": "Turtle Check Men Navy Blue Shirt",
+    "image_paths": [
+        "product_images/15970.jpg",
+        "product_images/multi_view/upper_detail.jpg",
+        "product_images/multi_view/central_detail.jpg"
+    ],
+    "experiment_type": "Original image and two detail crops",
+    "generated_listing": {
+        "title": "Turtle Check Men's Navy Blue Casual Shirt",
+        "description": "Step out in style with the Turtle Check Men's Navy Blue Shirt, perfect for those relaxed, casual days. This shirt combines a timeless check pattern with a deep navy blue hue to create a versatile wardrobe staple. Designed for the modern man, it effortlessly blends comfort with sophistication, making it an ideal choice for any casual occasion. The lightweight fabric ensures breathability, while the classic button-down design provides a polished appearance. Pair it with jeans or chinos for a laid-back yet put-together look. Whether you're headed to a weekend brunch or a casual evening out, this shirt is sure to make a statement.",
+        "features": [
+            "Timeless check pattern",
+            "Navy blue color for versatile styling",
+            "Lightweight and breathable fabric",
+            "Classic button-down design",
+            "Comfortable fit for casual wear",
+            "Perfect for pairing with jeans or chinos",
+            "Easy to maintain and durable"
+        ],
+        "keywords": "men's shirt, navy blue shirt, casual shirt, check pattern, button-down shirt, lightweight shirt, versatile men's shirt, weekend wear, casual fashion, comfortable men's shirt, Turtle brand, men's fashion, wardrobe staple, breathable shirt, easy care"
+    },
+    "validation": {
+        "Title length valid": true,
+        "Description length valid": false,
+        "Feature count valid": true,
+        "Keyword count valid": true
+    },
+    "processing_time_seconds": 3.7510306239128113,
+    "api_usage": {
+        "model": "gpt-4o-2024-08-06",
+        "input_tokens": 1154,
+        "output_tokens": 234,
+        "total_tokens": 1388
+    }
+}

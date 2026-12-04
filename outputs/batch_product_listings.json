@@ -1,0 +1,170 @@
+[
+    {
+        "product_id": 15970,
+        "original_name": "Turtle Check Men Navy Blue Shirt",
+        "category": "Apparel",
+        "price": 29.99,
+        "price_source": "Simulated",
+        "image_path": "product_images/15970.jpg",
+        "generated_listing": {
+            "title": "Stylish Turtle Check Navy Blue Men's Shirt",
+            "description": "Elevate your casual wardrobe with the Turtle Check Men Navy Blue Shirt, a perfect blend of style and comfort. Featuring a classic check pattern in striking navy blue, this shirt offers a versatile design that's ideal for any casual outing. Its relaxed fit ensures all-day comfort, making it a staple for the modern man. The shirt's crisp collar and button-up front provide a polished look, while the soft fabric promises a comfortable wear. Whether you're heading out for a casual lunch or an informal meet-up, this shirt will ensure you step out in style and confidence. Pair it with your favorite jeans or chinos for a complete look that's sure to impress. This shirt is designed to be both fashionable and functional, making it a must-have addition to any man's apparel collection.",
+            "features": [
+                "Classic check pattern",
+                "Elegant navy blue color",
+                "Comfortable casual fit",
+                "Crisp collar design",
+                "Button-up front",
+                "Versatile for various occasions",
+                "Soft and breathable fabric"
+            ],
+            "keywords": "men's shirts, navy blue shirt, check pattern shirt, casual men's wear, stylish men's shirts, Turtle Check shirt, button-up shirt, men's fashion, comfortable men's clothing, trendy men's shirt, men's checked shirt, versatile men's shirt, soft fabric, relaxed fit shirt, casual shirt for men"
+        },
+        "validation": {
+            "Title length valid": true,
+            "Description length valid": false,
+            "Feature count valid": true,
+            "Keyword count valid": true
+        },
+        "api_usage": {
+            "model": "gpt-4o-2024-08-06",
+            "input_tokens": 644,
+            "output_tokens": 264,
+            "total_tokens": 908
+        }
+    },
+    {
+        "product_id": 39386,
+        "original_name": "Peter England Men Party Blue Jeans",
+        "category": "Apparel",
+        "price": 29.99,
+        "price_source": "Simulated",
+        "image_path": "product_images/39386.jpg",
+        "generated_listing": {
+            "title": "Peter England Men's Blue Party Jeans",
+            "description": "Elevate your style with the Peter England Men's Blue Party Jeans, the perfect blend of comfort and trend-setting fashion. Designed for the modern man, these jeans boast a rich blue hue that complements any casual ensemble. Whether you're headed for a relaxed day out or a lively night on the town, their versatile look transitions effortlessly. The high-quality fabric ensures durability, while the tailored fit accentuates your frame, providing a sleek silhouette. Enjoy the blend of fashion and functionality with these jeans that promise not just to meet but exceed your style expectations. Their stylish cut and refined stitching add a touch of sophistication, making them a must-have in every wardrobe.",
+            "features": [
+                "Rich blue color for versatile styling",
+                "Comfort fit perfect for casual outings",
+                "High-quality fabric for durability",
+                "Stylish cut with refined stitching",
+                "Tailored fit accentuates the silhouette",
+                "Perfect for day and night outings",
+                "Designed for modern men"
+            ],
+            "keywords": "Peter England, men's jeans, blue jeans, party jeans, casual wear, men's fashion, stylish jeans, trendy jeans, high-quality jeans, comfortable jeans, durable jeans, men's apparel, versatile jeans"
+        },
+        "validation": {
+            "Title length valid": true,
+            "Description length valid": false,
+            "Feature count valid": true,
+            "Keyword count valid": true
+        },
+        "api_usage": {
+            "model": "gpt-4o-2024-08-06",
+            "input_tokens": 643,
+            "output_tokens": 234,
+            "total_tokens": 877
+        }
+    },
+    {
+        "product_id": 59263,
+        "original_name": "Titan Women Silver Watch",
+        "category": "Accessories",
+        "price": 39.99,
+        "price_source": "Simulated",
+        "image_path": "product_images/59263.jpg",
+        "generated_listing": {
+            "title": "Titan Women's Elegant Silver Watch",
+            "description": "Enhance your everyday style with the Titan Women's Silver Watch, a perfect blend of elegance and functionality. Crafted for the modern woman, this exquisite timepiece features a sleek silver design that complements any casual ensemble. With its minimalist face and well-defined hour markers, timekeeping is both easy and stylish. Whether you're heading to a lunch with friends or a meeting at work, this watch is your ultimate accessory for every occasion. The durable stainless steel strap offers a comfortable fit, while its reliable movement ensures accurate timekeeping. Elevate your everyday look with a watch that speaks sophistication and simplicity.",
+            "features": [
+                "Sleek silver-tone finish",
+                "Minimalist dial design",
+                "Stainless steel strap for durability",
+                "Comfortable fit for all-day wear",
+                "Reliable timekeeping mechanism",
+                "Versatile style for casual occasions",
+                "Designed for modern women"
+            ],
+            "keywords": "Titan watch, women's silver watch, elegant timepiece, casual ladies watch, silver wristwatch, Titan accessories, women's casual watch, stainless steel watch, minimalist watch, stylish women's watch, affordable women's watch, Titan silver, fashion accessory, modern woman's watch, ladies watch casual"
+        },
+        "validation": {
+            "Title length valid": true,
+            "Description length valid": false,
+            "Feature count valid": true,
+            "Keyword count valid": true
+        },
+        "api_usage": {
+            "model": "gpt-4o-2024-08-06",
+            "input_tokens": 641,
+            "output_tokens": 231,
+            "total_tokens": 872
+        }
+    },
+    {
+        "product_id": 21379,
+        "original_name": "Manchester United Men Solid Black Track Pants",
+        "category": "Apparel",
+        "price": 29.99,
+        "price_source": "Simulated",
+        "image_path": "product_images/21379.jpg",
+        "generated_listing": {
+            "title": "Manchester United Black Men's Track Pants",
+            "description": "Elevate your casual wear with the Manchester United Men Solid Black Track Pants, perfect for fans and fashion enthusiasts alike. Crafted for comfort and style, these track pants boast a sleek black design highlighted by the iconic Manchester United emblem. Ideal for everyday wear, whether you're lounging at home or heading out for a casual outing, these pants offer a versatile addition to your wardrobe. The elastic waistband provides a snug fit, while the breathable fabric ensures comfort throughout the day. Show your support for the Red Devils in style and embrace the perfect blend of comfort and club pride.",
+            "features": [
+                "Solid black color with Manchester United emblem",
+                "Comfortable elastic waistband",
+                "Breathable fabric for all-day wear",
+                "Versatile style for casual outings",
+                "Available in men's sizes",
+                "Perfect for Manchester United fans",
+                "Ideal for leisure and sports activities"
+            ],
+            "keywords": "Manchester United, black track pants, men's apparel, casual wear, sportswear, Manchester United fans, comfortable track pants, breathable pants, elastic waistband, men's fashion, Man Utd, Red Devils, leisure pants, sports activities, football wear"
+        },
+        "validation": {
+            "Title length valid": true,
+            "Description length valid": false,
+            "Feature count valid": true,
+            "Keyword count valid": true
+        },
+        "api_usage": {
+            "model": "gpt-4o-2024-08-06",
+            "input_tokens": 645,
+            "output_tokens": 224,
+            "total_tokens": 869
+        }
+    },
+    {
+        "product_id": 53759,
+        "original_name": "Puma Men Grey T-shirt",
+        "category": "Apparel",
+        "price": 29.99,
+        "price_source": "Simulated",
+        "image_path": "product_images/53759.jpg",
+        "generated_listing": {
+            "title": "Puma Men's Casual Grey T-shirt – Stylish Comfort",
+            "description": "Elevate your casual wardrobe with the Puma Men's Grey T-shirt, designed to provide both comfort and style for everyday wear. This sleek grey t-shirt is ideal for men who appreciate a blend of classic design and modern flair. Its versatile color pairs effortlessly with jeans or shorts, making it a perfect choice for any casual outing. The t-shirt features a subtle Puma logo on the chest, adding a touch of sporty elegance. Made with quality materials, it ensures a soft and breathable fit, keeping you comfortable all day long. Whether you're heading out for a casual day with friends or enjoying some downtime at home, this t-shirt is your go-to option for easy, relaxed style.",
+            "features": [
+                "Classic grey color for versatile styling",
+                "Subtle Puma logo for a sporty touch",
+                "Soft, breathable material for comfort",
+                "Ideal for casual wear and easy pairing",
+                "Designed for a relaxed, comfortable fit"
+            ],
+            "keywords": "Puma t-shirt, men's casual wear, grey t-shirt, stylish men's shirts, casual apparel for men, Puma clothing, men's fashion tops, comfortable t-shirts, everyday wear, breathable shirts, sporty men's t-shirt, casual outfits, versatile men's clothing, quality men’s t-shirt, Puma casual t-shirts"
+        },
+        "validation": {
+            "Title length valid": true,
+            "Description length valid": false,
+            "Feature count valid": true,
+            "Keyword count valid": true
+        },
+        "api_usage": {
+            "model": "gpt-4o-2024-08-06",
+            "input_tokens": 643,
+            "output_tokens": 256,
+            "total_tokens": 899
+        }
+    }
+]
