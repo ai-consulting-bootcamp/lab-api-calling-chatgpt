@@ -1,0 +1,5 @@
+Requirement,Required,Actual,Passed
+Title length,1-60 characters,35,True
+Description length,150-200 words,173,True
+Feature count,5-7 features,7,True
+SEO keyword count,10-15 keywords,10,True

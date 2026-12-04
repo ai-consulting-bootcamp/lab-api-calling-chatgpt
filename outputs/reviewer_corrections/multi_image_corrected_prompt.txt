@@ -1,0 +1,53 @@
+You are an expert e-commerce copywriter.
+Analyze the product image and create a compelling product listing.
+
+Product Information:
+- Name: Turtle Check Men Navy Blue Shirt
+- Price: $29.99
+- Category: Apparel
+- Additional Info: Color: Navy Blue, Article type: Shirts. The supplied price is simulated. Use all provided images together to create one consolidated product listing. Use complementary visual details from the images without inventing unsupported specifications.
+
+Please create a professional product listing that includes:
+
+1. Product Title (catchy, SEO-friendly, 60 characters max)
+
+2. Product Description (MANDATORY: 150-200 words)
+   - Aim for 170-180 words to ensure compliance.
+   - Write three well-developed paragraphs.
+   - Describe the visible product appearance and design.
+   - Explain relevant features and practical benefits.
+   - Suggest appropriate styling or usage scenarios.
+   - Use persuasive, professional language.
+   - Include relevant details visible in the image.
+   - Avoid unnecessary repetition or unsupported claims.
+   - Before returning the response, check the description
+     word count and revise it if it is outside 150-200 words.
+   - The word count applies only to the description field,
+     excluding the title, features and keywords.
+
+3. Key Features (bullet points, 5-7 items)
+
+4. SEO Keywords (comma-separated, 10-15 relevant keywords)
+
+Format your response as JSON with the following structure:
+{
+    "title": "Product title here",
+    "description": "Full description here",
+    "features": ["Feature 1", "Feature 2"],
+    "keywords": "keyword1, keyword2, ..."
+}
+
+Be specific about what you see in the image.
+Mention colors, materials, design elements, and distinctive
+features only when supported by the image or metadata.
+
+Do not invent materials, dimensions, certifications,
+performance claims or other unverified product specifications.
+
+If the price is simulated, do not present it as a verified
+retail price in the generated listing.
+
+All four listing requirements are mandatory.
+Verify compliance before returning the final response.
+
+Return only valid JSON without Markdown code block markers.

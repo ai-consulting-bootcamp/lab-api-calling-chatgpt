@@ -398,3 +398,60 @@ Full fresh notebook execution has not been independently verified. Fresh API req
 This lab demonstrated the transition from a single multimodal API request to a structured AI-enabled business workflow.
 
 The most important learning was that reliable AI integration requires more than generating content. It requires secure authentication, input preparation, prompt engineering, deterministic validation, controlled error handling, cost management and end-to-end functional testing.
+
+## Reviewer Feedback — Mandatory Corrections
+
+The two required reviewer corrections were addressed
+by refining the product description prompt and
+validating the regenerated listings.
+
+| Requirement | Original | Corrected | Status |
+|---|---:|---:|---|
+| Step 5: Single-image description | 132 words | 173 words | Passed |
+| Bonus 1: Multi-image description | 103 words | 170 words | Passed |
+
+Both corrected descriptions satisfy the mandatory
+150–200-word requirement and pass all four structural
+validation criteria.
+
+The original results were preserved for traceability.
+
+### Correction Evidence
+
+- [Corrected single-image listing](outputs/sample_product_listing.json)
+- [Corrected multi-image listing](outputs/multi_image_listing.json)
+- [Single-image validation](outputs/reviewer_corrections/single_image_validation.csv)
+- [Multi-image validation](outputs/reviewer_corrections/multi_image_validation.csv)
+- [Original results and refined prompts](outputs/reviewer_corrections/)
+- [Supporting screenshots](screenshots/)
+
+### Impact on Existing Artifacts
+
+The affected batch listing, quality summary,
+e-commerce catalogue, Shopify export and API cost
+records were synchronized.
+
+The average batch validation score increased from
+75% to 80%.
+
+Two additional API requests consumed 2,644 tokens,
+with an estimated additional cost of $0.011163.
+
+The cumulative recorded API usage is:
+
+- Requests: 13
+- Input tokens: 9,760
+- Output tokens: 3,195
+- Total tokens: 12,955
+- Estimated cost: $0.056350
+
+Historical experimental comparisons were retained.
+Other product listings and optional bonus challenge
+implementations remain unchanged.
+
+Structural validation does not independently establish
+the factual accuracy of generated product claims.
+Human review remains necessary before publication.
+
+Both mandatory reviewer corrections have been
+completed and locally validated.
