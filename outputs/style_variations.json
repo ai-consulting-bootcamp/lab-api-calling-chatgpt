@@ -1,0 +1,144 @@
+[
+    {
+        "product_id": 15970,
+        "variant": "A_formal",
+        "configuration": {
+            "tone": "Formal",
+            "language": "Simple",
+            "target_audience": "General adult consumers"
+        },
+        "generated_listing": {
+            "title": "Stylish Navy Blue Check Shirt for Men",
+            "description": "Elevate your casual wardrobe with the Turtle Check Men Navy Blue Shirt, designed for the modern man who values both style and comfort. This versatile shirt features a classic check pattern in rich navy blue, perfect for any casual outing or relaxed workplace setting. Crafted with attention to detail, it boasts a regular fit that flatters any body type. The soft fabric ensures all-day comfort, while the sharp collar adds a touch of sophistication. Pair it with jeans for a relaxed look or chinos for a more polished ensemble. Experience effortless style and timeless appeal with this essential piece in your closet.",
+            "features": [
+                "Classic navy blue check pattern",
+                "Regular fit for comfort and style",
+                "Soft and breathable fabric",
+                "Button-down front",
+                "Sharp, sophisticated collar",
+                "Suitable for casual and semi-formal occasions",
+                "Versatile styling options"
+            ],
+            "keywords": "men's fashion, navy blue shirt, casual shirt, checkered shirt, stylish men's shirt, button-down shirt, comfortable men's wear, casual wear for men, men's apparel, trendy men's shirts"
+        },
+        "validation": {
+            "Title length valid": true,
+            "Description length valid": false,
+            "Feature count valid": true,
+            "Keyword count valid": true
+        },
+        "processing_time_seconds": 2.8341583739966154,
+        "api_usage": {
+            "model": "gpt-4o-2024-08-06",
+            "input_tokens": 717,
+            "output_tokens": 214,
+            "total_tokens": 931
+        }
+    },
+    {
+        "product_id": 15970,
+        "variant": "B_casual",
+        "configuration": {
+            "tone": "Casual",
+            "language": "Simple",
+            "target_audience": "General adult consumers"
+        },
+        "generated_listing": {
+            "title": "Stylish Navy Blue Men's Checkered Shirt",
+            "description": "Elevate your casual wardrobe with our Turtle Check Men Navy Blue Shirt, a perfect blend of style and comfort designed for the modern man. This shirt features a classic checkered pattern in navy blue, creating a timeless and versatile look that's ideal for any casual outing. The button-down design and neatly tailored fit offer a polished appearance while being comfortable enough for everyday wear. Whether you're heading to a casual lunch or going for a relaxed night out, this shirt ensures you look effortlessly stylish. Pair it with your favorite jeans or chinos for a complete look that exudes confidence and contemporary style. Embrace your casual side with a touch of sophistication.",
+            "features": [
+                "Classic navy blue checkered pattern",
+                "Comfortable and breathable fabric",
+                "Casual button-down design",
+                "Tailored fit for a polished look",
+                "Versatile style, pairs with jeans or chinos",
+                "Perfect for casual outings"
+            ],
+            "keywords": "men's shirt, navy blue shirt, checkered shirt, casual shirt, men's apparel, button-down shirt, stylish men's shirt, comfortable shirt, tailored fit, versatile shirt, modern men's fashion, casual wear"
+        },
+        "validation": {
+            "Title length valid": true,
+            "Description length valid": false,
+            "Feature count valid": true,
+            "Keyword count valid": true
+        },
+        "processing_time_seconds": 2.939331293106079,
+        "api_usage": {
+            "model": "gpt-4o-2024-08-06",
+            "input_tokens": 717,
+            "output_tokens": 229,
+            "total_tokens": 946
+        }
+    },
+    {
+        "product_id": 15970,
+        "variant": "C_technical",
+        "configuration": {
+            "tone": "Formal",
+            "language": "Technical",
+            "target_audience": "General adult consumers"
+        },
+        "generated_listing": {
+            "title": "Turtle Check Men Navy Blue Casual Shirt",
+            "description": "Elevate your casual wardrobe with the Turtle Check Men Navy Blue Shirt, a perfect blend of style and comfort tailored for the modern man. This shirt features a classic check pattern that effortlessly combines navy blue shades with contrasting elements, making it an ideal choice for various casual occasions. The shirt is designed with a standard collar and buttoned front, offering versatility and ease of wear. Crafted for durability and ease of maintenance, this shirt ensures you stay stylish with minimal effort. Whether you're out for a casual outing or meeting friends, the Turtle Check Men Navy Blue Shirt promises to add a touch of sophistication and freshness to your look.",
+            "features": [
+                "Classic navy blue check pattern",
+                "Standard collar design",
+                "Buttoned front for versatile styling",
+                "Casual fit ideal for everyday wear",
+                "Durable and easy-to-maintain fabric",
+                "Works well with various casual bottoms"
+            ],
+            "keywords": "men's shirt, navy blue shirt, casual wear, check pattern shirt, men's fashion, stylish shirt, buttoned shirt, modern casual shirt, fashionable men's shirt, turtle shirt, men's apparel, everyday shirt, durable men's shirt, collar shirt"
+        },
+        "validation": {
+            "Title length valid": true,
+            "Description length valid": false,
+            "Feature count valid": true,
+            "Keyword count valid": true
+        },
+        "processing_time_seconds": 3.7321885004639626,
+        "api_usage": {
+            "model": "gpt-4o-2024-08-06",
+            "input_tokens": 717,
+            "output_tokens": 232,
+            "total_tokens": 949
+        }
+    },
+    {
+        "product_id": 15970,
+        "variant": "D_young_adults",
+        "configuration": {
+            "tone": "Casual",
+            "language": "Simple",
+            "target_audience": "Young adult fashion shoppers"
+        },
+        "generated_listing": {
+            "title": "Trendy Turtle Check Navy Blue Men's Shirt",
+            "description": "Step up your style game with the Turtle Check Men Navy Blue Shirt, designed perfectly for casual outings. This fashionable piece features a trendy check pattern that effortlessly combines classic charm with modern appeal. The vibrant navy blue color is both versatile and stylish, making it a must-have in any wardrobe.\n\nCrafted for comfort and ease, this shirt suits any casual occasion with its breathable fabric and relaxed fit. Whether you're out for brunch or enjoying a laid-back evening with friends, this shirt ensures you look sharp and feel comfortable. Its classic collar and button-up design add a touch of sophistication, while the checks provide just the right amount of flair.\n\nSo why settle for ordinary when you can turn heads with this eye-catching shirt? Embrace your style, make a statement, and experience unparalleled comfort with every wear.",
+            "features": [
+                "Trendy check pattern",
+                "Vibrant navy blue color",
+                "Comfortable casual wear",
+                "Classic collar design",
+                "Button-up style",
+                "Versatile styling options",
+                "Relaxed fit"
+            ],
+            "keywords": "men's fashion, casual shirt, check pattern, navy blue shirt, trendy apparel, comfortable shirt, stylish menswear, summer fashion, casual wear, versatile outfit, fashion shirts"
+        },
+        "validation": {
+            "Title length valid": true,
+            "Description length valid": false,
+            "Feature count valid": true,
+            "Keyword count valid": true
+        },
+        "processing_time_seconds": 3.894350752234459,
+        "api_usage": {
+            "model": "gpt-4o-2024-08-06",
+            "input_tokens": 718,
+            "output_tokens": 252,
+            "total_tokens": 970
+        }
+    }
+]

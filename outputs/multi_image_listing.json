@@ -1,0 +1,37 @@
+{
+    "product_id": 15970,
+    "original_name": "Turtle Check Men Navy Blue Shirt",
+    "image_paths": [
+        "product_images/15970.jpg",
+        "product_images/multi_view/upper_detail.jpg",
+        "product_images/multi_view/central_detail.jpg"
+    ],
+    "experiment_type": "Original image and two detail crops",
+    "generated_listing": {
+        "title": "Stylish Turtle Check Men's Navy Blue Shirt",
+        "description": "Elevate your wardrobe with the Turtle Check Men's Navy Blue Shirt, a versatile addition that blends timeless design with contemporary flair. This shirt features a classic checkered pattern in navy blue and white, offering a stylish yet understated look. The shirt's regular fit ensures comfort, making it ideal for both casual outings and semi-formal events.\n\nCrafted with attention to detail, this shirt includes a crisp, contrasting collar and buttoned cuffs that add a touch of sophistication. Whether you're heading to a business meeting or a casual dinner, this shirt provides the perfect balance of elegance and ease. Wear it tucked into trousers for a polished look or leave it untucked with jeans for a more relaxed vibe.\n\nThe Turtle Check Men's Navy Blue Shirt is not just about style but also about functionality. The breathable fabric keeps you comfortable throughout the day, while its durable construction ensures long-lasting wear. Perfect for layering, it can be paired under a blazer or over a t-shirt, adapting to any occasion with effortless charm.",
+        "features": [
+            "Classic checkered pattern",
+            "Contrasting navy blue collar",
+            "Buttoned cuffs",
+            "Regular fit for comfort",
+            "Versatile styling options",
+            "Breathable fabric",
+            "Durable construction"
+        ],
+        "keywords": "men's shirt, navy blue shirt, checkered shirt, casual shirt, semi-formal shirt, regular fit shirt, Turtle Check, stylish men's shirt, versatile men's apparel, breathable shirt"
+    },
+    "validation": {
+        "Title length valid": true,
+        "Description length valid": true,
+        "Feature count valid": true,
+        "Keyword count valid": true
+    },
+    "processing_time_seconds": 4.774308292195201,
+    "api_usage": {
+        "model": "gpt-4o-2024-08-06",
+        "input_tokens": 1286,
+        "output_tokens": 293,
+        "total_tokens": 1579
+    }
+}

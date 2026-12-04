@@ -1,0 +1,34 @@
+{
+    "product_id": 15970,
+    "original_name": "Turtle Check Men Navy Blue Shirt",
+    "category": "Apparel",
+    "price": 29.99,
+    "price_source": "Simulated",
+    "image_path": "product_images/15970.jpg",
+    "generated_listing": {
+        "title": "Stylish Turtle Check Navy Blue Men's Shirt",
+        "description": "Elevate your casual wardrobe with the Turtle Check Men Navy Blue Shirt, a perfect blend of style and comfort. Featuring a classic check pattern in striking navy blue, this shirt offers a versatile design that's ideal for any casual outing. Its relaxed fit ensures all-day comfort, making it a staple for the modern man. The shirt's crisp collar and button-up front provide a polished look, while the soft fabric promises a comfortable wear. Whether you're heading out for a casual lunch or an informal meet-up, this shirt will ensure you step out in style and confidence. Pair it with your favorite jeans or chinos for a complete look that's sure to impress. This shirt is designed to be both fashionable and functional, making it a must-have addition to any man's apparel collection.",
+        "features": [
+            "Classic check pattern",
+            "Elegant navy blue color",
+            "Comfortable casual fit",
+            "Crisp collar design",
+            "Button-up front",
+            "Versatile for various occasions",
+            "Soft and breathable fabric"
+        ],
+        "keywords": "men's shirts, navy blue shirt, check pattern shirt, casual men's wear, stylish men's shirts, Turtle Check shirt, button-up shirt, men's fashion, comfortable men's clothing, trendy men's shirt, men's checked shirt, versatile men's shirt, soft fabric, relaxed fit shirt, casual shirt for men"
+    },
+    "validation": {
+        "Title length valid": true,
+        "Description length valid": false,
+        "Feature count valid": true,
+        "Keyword count valid": true
+    },
+    "api_usage": {
+        "model": "gpt-4o-2024-08-06",
+        "input_tokens": 644,
+        "output_tokens": 264,
+        "total_tokens": 908
+    }
+}

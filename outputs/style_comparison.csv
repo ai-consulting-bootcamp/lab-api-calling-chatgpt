@@ -1,0 +1,5 @@
+variant,tone,language,target_audience,title_characters,description_words,feature_count,keyword_count,quality_score,total_tokens,processing_time_seconds
+A_formal,Formal,Simple,General adult consumers,37,102,7,10,75.0,931,2.83
+B_casual,Casual,Simple,General adult consumers,39,112,6,12,75.0,946,2.94
+C_technical,Formal,Technical,General adult consumers,39,111,6,14,75.0,949,3.73
+D_young_adults,Casual,Simple,Young adult fashion shoppers,41,138,7,11,75.0,970,3.89

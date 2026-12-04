@@ -1,0 +1,7 @@
+test,expected,actual,passed
+Valid image,Image accepted,Image accepted,True
+Missing image,FileNotFoundError,FileNotFoundError,True
+Corrupted image,UnidentifiedImageError,UnidentifiedImageError,True
+Temporary API failure,Recovery after 3 attempts,Recovery after 3 attempts,True
+Insufficient description length,Content validation failure,Content validation failure,True
+Persistent API failure,Stopped after 3 attempts,Stopped after 3 attempts,True
