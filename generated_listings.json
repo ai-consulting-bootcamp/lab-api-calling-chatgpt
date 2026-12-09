@@ -1,0 +1,137 @@
+[
+  {
+    "product_id": 15970,
+    "original_name": "Turtle Check Men Navy Blue Shirt",
+    "price": 103.12,
+    "category": "Apparel - Shirts",
+    "image_path": "product_images/product_15970.jpg",
+    "model_used": "gpt-4o-mini",
+    "tokens_used": {
+      "prompt_tokens": 8824,
+      "completion_tokens": 296,
+      "total_tokens": 9120
+    },
+    "listing": {
+      "title": "Stylish Navy Blue Turtle Check Shirt for Men",
+      "description": "Elevate your wardrobe with the Turtle Check Men Navy Blue Shirt, designed for the modern man who values style and comfort. This shirt features a striking navy blue base adorned with a classic check pattern, combining sophistication with a casual flair. The short sleeves provide a relaxed fit, perfect for warm days or layering under a jacket. Crafted from high-quality materials, this shirt ensures durability while offering a soft, breathable feel against the skin. The tailored fit enhances your silhouette, making it suitable for both casual outings and semi-formal occasions. Pair it effortlessly with jeans or chinos for a polished look. Whether you're heading to a weekend brunch or a casual office environment, this shirt is a versatile addition to your collection.",
+      "features": [
+        "Classic navy blue base with a stylish check pattern",
+        "Short sleeves for a relaxed, comfortable fit",
+        "Tailored fit enhances your silhouette",
+        "Crafted from high-quality, breathable materials",
+        "Versatile for casual and semi-formal occasions",
+        "Easy to pair with jeans or chinos",
+        "Durable construction for long-lasting wear"
+      ],
+      "keywords": "navy blue shirt, men’s check shirt, stylish men’s apparel, casual shirts for men, short sleeve shirt, tailored fit shirt, breathable fabric shirt, versatile men’s clothing, quality men’s shirts, trendy check pattern shirt"
+    }
+  },
+  {
+    "product_id": 39386,
+    "original_name": "Peter England Men Party Blue Jeans",
+    "price": 23.24,
+    "category": "Apparel - Jeans",
+    "image_path": "product_images/product_39386.jpg",
+    "model_used": "gpt-4o-mini",
+    "tokens_used": {
+      "prompt_tokens": 8823,
+      "completion_tokens": 281,
+      "total_tokens": 9104
+    },
+    "listing": {
+      "title": "Stylish Peter England Men's Blue Party Jeans",
+      "description": "Elevate your casual wardrobe with the Peter England Men Party Blue Jeans, designed for comfort and style. These jeans feature a rich blue hue that effortlessly complements a variety of outfits, making them perfect for any social occasion. Crafted from high-quality denim, the fabric offers a soft touch while ensuring durability for long-lasting wear. The classic fit provides a flattering silhouette, allowing for ease of movement without compromising on style. Subtle fading and whiskering details add a modern touch, enhancing the overall aesthetic. Pair these jeans with a smart shirt or a casual tee for a versatile look that transitions seamlessly from day to night. Make a statement at your next gathering with these essential jeans that blend comfort and contemporary design.",
+      "features": [
+        "Rich blue color for versatile styling",
+        "Crafted from high-quality, durable denim",
+        "Classic fit for comfort and mobility",
+        "Subtle fading and whiskering for a modern look",
+        "Perfect for casual and party occasions",
+        "Easy to pair with various tops and shoes",
+        "Affordable price at just $23.24"
+      ],
+      "keywords": "men's jeans, blue jeans, party jeans, casual wear, denim, stylish jeans, comfortable fit, affordable jeans, Peter England, modern design, versatile apparel, men's fashion"
+    }
+  },
+  {
+    "product_id": 59263,
+    "original_name": "Titan Women Silver Watch",
+    "price": 55.74,
+    "category": "Accessories - Watches",
+    "image_path": "product_images/product_59263.jpg",
+    "model_used": "gpt-4o-mini",
+    "tokens_used": {
+      "prompt_tokens": 8821,
+      "completion_tokens": 286,
+      "total_tokens": 9107
+    },
+    "listing": {
+      "title": "Elegant Titan Women Silver Watch - Timeless Style",
+      "description": "Discover the perfect blend of elegance and functionality with the Titan Women Silver Watch. Crafted with a stunning silver base color, this watch features a minimalist design that speaks volumes about sophistication. The sleek round dial is adorned with simple yet stylish hour and minute hands, ensuring readability while maintaining a chic aesthetic. The polished silver bracelet complements the watch face beautifully, providing a comfortable fit for everyday wear or special occasions. Made from durable materials, this watch is designed to withstand the test of time, making it a reliable accessory for any outfit. Whether you're dressing up for a night out or keeping it casual, this watch adds a touch of refinement to your look. Elevate your accessory game with this timeless piece that embodies modern elegance and classic charm.",
+      "features": [
+        "Sleek silver base color for a sophisticated look",
+        "Minimalist round dial with easy-to-read hands",
+        "Durable polished silver bracelet for comfort",
+        "Perfect for both casual and formal occasions",
+        "Timeless design that complements any outfit",
+        "Reliable craftsmanship for long-lasting wear",
+        "Lightweight and comfortable for all-day use"
+      ],
+      "keywords": "Titan watch, women's silver watch, elegant accessories, stylish timepiece, minimalist watch, durable bracelet, fashion watches, timeless design, everyday elegance, sophisticated jewelry"
+    }
+  },
+  {
+    "product_id": 21379,
+    "original_name": "Manchester United Men Solid Black Track Pants",
+    "price": 49.01,
+    "category": "Apparel - Track Pants",
+    "image_path": "product_images/product_21379.jpg",
+    "model_used": "gpt-4o-mini",
+    "tokens_used": {
+      "prompt_tokens": 8825,
+      "completion_tokens": 243,
+      "total_tokens": 9068
+    },
+    "listing": {
+      "title": "Manchester United Men's Black Track Pants",
+      "description": "Elevate your casual wardrobe with the Manchester United Men Solid Black Track Pants. Crafted from high-quality materials, these track pants feature a sleek black design that effortlessly combines style and comfort. The soft fabric ensures a comfortable fit, making them perfect for both workouts and lounging. A subtle Manchester United logo adds a touch of team spirit, while the relaxed fit allows for easy movement. Whether you're hitting the gym or enjoying a day out, these track pants will keep you looking sharp and feeling great. Pair them with your favorite tee or hoodie for a complete sporty look.",
+      "features": [
+        "Official Manchester United merchandise",
+        "Sleek solid black design for versatile styling",
+        "Soft, comfortable fabric for all-day wear",
+        "Relaxed fit for ease of movement",
+        "Subtle logo detailing for team pride",
+        "Perfect for workouts or casual outings",
+        "Available in multiple sizes"
+      ],
+      "keywords": "Manchester United track pants, men's black track pants, sportswear, casual pants, athletic wear, comfortable pants, team apparel, gym wear, stylish track pants, men's apparel"
+    }
+  },
+  {
+    "product_id": 53759,
+    "original_name": "Puma Men Grey T-shirt",
+    "price": 115.73,
+    "category": "Apparel - Tshirts",
+    "image_path": "product_images/product_53759.jpg",
+    "model_used": "gpt-4o-mini",
+    "tokens_used": {
+      "prompt_tokens": 8823,
+      "completion_tokens": 265,
+      "total_tokens": 9088
+    },
+    "listing": {
+      "title": "Puma Men's Stylish Grey T-Shirt for Everyday Wear",
+      "description": "Elevate your casual wardrobe with the Puma Men Grey T-shirt, a perfect blend of style and comfort. Crafted from high-quality materials, this t-shirt features a sleek grey base color that effortlessly complements any outfit. The modern fit provides a flattering silhouette, making it ideal for both lounging and active days. The soft fabric ensures all-day comfort, while the subtle Puma logo adds a touch of sporty elegance. Whether paired with jeans for a laid-back look or shorts for a day out, this versatile t-shirt is a must-have for any fashion-forward man. Experience the perfect combination of functionality and style with this essential piece.",
+      "features": [
+        "Premium quality fabric for ultimate comfort",
+        "Stylish grey color suitable for various occasions",
+        "Modern fit enhances your silhouette",
+        "Subtle Puma logo for a sporty touch",
+        "Versatile design pairs well with any bottom",
+        "Ideal for casual outings or relaxed days at home",
+        "Durable construction for long-lasting wear"
+      ],
+      "keywords": "Puma t-shirt, men's grey t-shirt, casual apparel, stylish tee, comfortable t-shirt, sportswear, everyday wear, modern fit, premium fabric, versatile clothing"
+    }
+  }
+]
