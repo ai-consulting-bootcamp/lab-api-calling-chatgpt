@@ -1,0 +1,10 @@
+[
+  {
+    "timestamp_utc": "2026-12-06T18:48:16.669267+00:00",
+    "product_id": 99999,
+    "product_name": "Simulated Missing-Image Product",
+    "image_path": "product_images/non_existent_file.jpg",
+    "error_type": "FileNotFoundError",
+    "error_message": "Image file not found: product_images/non_existent_file.jpg"
+  }
+]
