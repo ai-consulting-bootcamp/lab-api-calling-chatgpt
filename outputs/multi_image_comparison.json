@@ -1,0 +1,64 @@
+{
+    "single_image": {
+        "image_count": 1,
+        "images": [
+            "IMG_0319.jpg"
+        ],
+        "listing": {
+            "title": "Chic Marc Jacobs Handbag for Effortless Style",
+            "description": "Elevate your accessory collection with the Marc Jacobs Handbag, a perfect blend of sophistication and contemporary design. This stunning handbag features a structured silhouette adorned with a striking gold-tone chain, offering an elegant touch for any occasion. The unique styling and rich color palette make it versatile enough to pair with both casual and formal outfits. Ideal for the modern individual who values both fashion and functionality, this handbag is designed for effortless wear. Its comfortable strap allows you to carry it with ease, whether you\u2019re heading to brunch or an evening out. Make a statement with this chic accessory that embodies the essence of Marc Jacobs' design philosophy.",
+            "features": [
+                "Stylish structured silhouette",
+                "Gold-tone chain detail",
+                "Versatile for any occasion",
+                "Comfortable carrying strap",
+                "Elegant color palette",
+                "Contemporary design aesthetic"
+            ],
+            "keywords": "Marc Jacobs handbag, chic accessories, structured handbag, gold-tone hardware, stylish bags, modern fashion, versatile handbag, elegant design, luxury accessories, contemporary style, handbag for women, fashion statement"
+        },
+        "validation": {
+            "Title length": true,
+            "Description length": false,
+            "Number of features": true,
+            "Number of SEO keywords": true
+        },
+        "description_words": 109,
+        "input_tokens": 3060,
+        "output_tokens": 241,
+        "cached_tokens": 0,
+        "estimated_cost_usd": 0.0006035999999999999
+    },
+    "multi_image": {
+        "image_count": 3,
+        "images": [
+            "IMG_0319.jpg",
+            "IMG_0320.jpg",
+            "IMG_0321.jpg"
+        ],
+        "listing": {
+            "title": "Chic Marc Jacobs Handbag for Every Occasion",
+            "description": "Elevate your accessory game with this stylish Marc Jacobs Handbag, a perfect blend of functionality and fashion. This chic handbag features a sturdy design, making it ideal for daily use or special occasions. The unique color combination of black and brown adds a sophisticated touch, while the gold-tone hardware elevates its overall appeal. The structured shape not only looks great but also allows for easy organization of your essentials. With its adjustable strap, you can wear it comfortably as a shoulder handbag or crossbody. Pair it with any outfit for a dash of elegance and a trendy vibe, whether you're heading to work or a night out. This Marc Jacobs Handbag is more than just an accessory; it's a statement piece that reflects your impeccable style and taste.",
+            "features": [
+                "Stylish black and brown color combination",
+                "Gold-tone hardware for a touch of luxury",
+                "Adjustable strap for versatile wear",
+                "Sturdy construction for everyday use",
+                "Unique structured design for easy organization",
+                "Ideal for various occasions, from casual to formal"
+            ],
+            "keywords": "Marc Jacobs handbag, designer handbag, stylish accessories, luxury handbag, gold-tone hardware, chic purse, everyday handbag, fashionable tote, adjustable strap, structured design, trendy handbag, elegant purse"
+        },
+        "validation": {
+            "Title length": true,
+            "Description length": false,
+            "Number of features": true,
+            "Number of SEO keywords": true
+        },
+        "description_words": 128,
+        "input_tokens": 8726,
+        "output_tokens": 279,
+        "cached_tokens": 0,
+        "estimated_cost_usd": 0.0014762999999999998
+    }
+}

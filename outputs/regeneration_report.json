@@ -1,0 +1,99 @@
+{
+    "results": [
+        {
+            "tone": "formal",
+            "original_assessment": {
+                "score": 75,
+                "title_characters": 54,
+                "description_words": 139,
+                "feature_count": 6,
+                "keyword_count": 12,
+                "failed_checks": [
+                    "Description length"
+                ],
+                "needs_review": true
+            },
+            "regenerated_listing": {
+                "title": "Turtle Check Men Navy Blue Shirt - Stylish & Versatile",
+                "description": "The Turtle Check Men Navy Blue Shirt features a classic checkered pattern that adds an element of sophistication to any wardrobe. The navy blue hue offers a stylish contrast, making it suitable for both casual and semi-formal occasions. Its tailored fit creates a polished appearance that instantly elevates your look.\n\nThis shirt is perfect for a variety of outings, from weekend brunches to evening gatherings. Pair it effortlessly with jeans for a laid-back vibe or with chinos for a more refined appearance. The short sleeves ensure comfort while allowing for easy movement, making it a great choice for warmer days.\n\nDurable and well-constructed, this shirt promises lasting wear. It is designed to maintain its shape and color, even after multiple washes. Ideal for the modern man, this versatile piece can be dressed up or down to suit any occasion, ensuring you look your best wherever you go.",
+                "features": [
+                    "Stylish navy blue color",
+                    "Classic checkered pattern",
+                    "Short sleeves for comfort",
+                    "Tailored fit for a polished look",
+                    "Versatile for various occasions",
+                    "Durable construction"
+                ],
+                "keywords": "navy blue shirt, men's apparel, checkered shirt, casual wear, semi-formal shirt, versatile clothing, short sleeve shirt, tailored fit shirt, stylish men's shirt, comfortable fashion, durable clothing, fashionable outfit"
+            },
+            "new_assessment": {
+                "score": 75,
+                "title_characters": 54,
+                "description_words": 147,
+                "feature_count": 6,
+                "keyword_count": 12,
+                "failed_checks": [
+                    "Description length"
+                ],
+                "needs_review": true
+            }
+        },
+        {
+            "tone": "casual",
+            "original_assessment": {
+                "score": 75,
+                "title_characters": 42,
+                "description_words": 142,
+                "feature_count": 6,
+                "keyword_count": 12,
+                "failed_checks": [
+                    "Description length"
+                ],
+                "needs_review": true
+            },
+            "regenerated_listing": {
+                "title": "Stylish Turtle Check Men\u2019s Navy Blue Shirt",
+                "description": "Introducing the Turtle Check Men\u2019s Navy Blue Shirt, a must-have addition to your wardrobe. This shirt features a classic check pattern in beautiful navy blue, perfect for a casual day out or a laid-back work meeting. The short sleeves offer comfort and breathability, ensuring you look sharp and feel great throughout the day.\n\nPair this versatile shirt with your favorite jeans or chinos for an effortlessly stylish look. Whether you're heading to lunch with friends or attending a family gathering, this shirt makes dressing up a breeze. The timeless design allows you to mix and match with various outfits, catering to your unique style.\n\nMade for the modern man, this shirt combines style and comfort in one package. Ideal for all seasons, it's a great option for both layering under jackets in cooler months and wearing alone during warmer days. Elevate your casual wardrobe with the Turtle Check Men\u2019s Navy Blue Shirt today!",
+                "features": [
+                    "Classic navy blue check pattern",
+                    "Comfortable short sleeves",
+                    "Versatile for casual and semi-formal occasions",
+                    "Easy to pair with jeans or chinos",
+                    "Timeless design for all seasons",
+                    "Ideal for everyday wear"
+                ],
+                "keywords": "navy blue shirt, men's apparel, check pattern shirt, casual shirts, short sleeve shirt, summer fashion, stylish men's clothing, versatile outfits, comfortable shirts, everyday wear, laid-back style, timeless design"
+            },
+            "new_assessment": {
+                "score": 100,
+                "title_characters": 42,
+                "description_words": 153,
+                "feature_count": 6,
+                "keyword_count": 12,
+                "failed_checks": [],
+                "needs_review": false
+            }
+        }
+    ],
+    "usage": [
+        {
+            "product_id": 15970,
+            "tone": "formal",
+            "input_tokens": 3209,
+            "output_tokens": 303,
+            "cached_tokens": 0,
+            "total_tokens": 3512,
+            "estimated_cost_usd": 0.0006631499999999999
+        },
+        {
+            "product_id": 15970,
+            "tone": "casual",
+            "input_tokens": 3209,
+            "output_tokens": 308,
+            "cached_tokens": 0,
+            "total_tokens": 3517,
+            "estimated_cost_usd": 0.0006661499999999999
+        }
+    ],
+    "estimated_total_cost_usd": 0.0013292999999999998
+}

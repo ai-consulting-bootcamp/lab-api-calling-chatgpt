@@ -1,0 +1,10 @@
+
+.env
+__pycache__/
+.cache/
+
+.vscode/
+
+my_product_images/
+
+.DS_Store
