@@ -1,0 +1,32 @@
+[
+    {
+        "product_id": 15970,
+        "tone": "formal",
+        "assessment": {
+            "score": 75,
+            "title_characters": 54,
+            "description_words": 139,
+            "feature_count": 6,
+            "keyword_count": 12,
+            "failed_checks": [
+                "Description length"
+            ],
+            "needs_review": true
+        }
+    },
+    {
+        "product_id": 15970,
+        "tone": "casual",
+        "assessment": {
+            "score": 75,
+            "title_characters": 42,
+            "description_words": 142,
+            "feature_count": 6,
+            "keyword_count": 12,
+            "failed_checks": [
+                "Description length"
+            ],
+            "needs_review": true
+        }
+    }
+]

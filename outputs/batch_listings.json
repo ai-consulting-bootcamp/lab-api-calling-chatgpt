@@ -1,0 +1,104 @@
+[
+    {
+        "product": {
+            "id": 39386,
+            "name": "Peter England Men Party Blue Jeans",
+            "category": "Apparel",
+            "article_type": "Jeans",
+            "colour": "Blue",
+            "price": 29.99,
+            "currency": "USD",
+            "price_is_simulated": true,
+            "image_path": ".cache/products/images/39386.jpg"
+        },
+        "model": "gpt-4o-mini",
+        "listing": {
+            "title": "Stylish Blue Party Jeans for Men by Peter England",
+            "description": "Elevate your wardrobe with the Peter England Men Party Blue Jeans, designed for style and comfort. These jeans feature a classic blue wash with a modern silhouette, perfect for both casual and semi-formal occasions. The versatile color effortlessly pairs with various tops, making them a must-have addition to your collection.\n\nCrafted for the modern man, these jeans boast a timeless cut that flatters any body type while offering ultimate ease of movement. Whether you're heading to a weekend gathering or a night out, these jeans will ensure you look sharp. Pair them with a stylish shirt or a relaxed tee for a complete ensemble.\n\nIdeal for social events, parties, or even a laid-back day out, these jeans are a perfect blend of fashion and functionality. The comfortable fit allows you to stay at ease throughout the day. Step out in confidence knowing you\u2019re dressed to impress with the Peter England Men Party Blue Jeans.",
+            "features": [
+                "Classic blue wash for a timeless look",
+                "Versatile styling for casual or semi-formal wear",
+                "Comfortable fit for ease of movement",
+                "Modern silhouette flatters all body types",
+                "Pairs well with a variety of tops",
+                "Ideal for social events and gatherings"
+            ],
+            "keywords": "blue jeans, Peter England, men's apparel, party jeans, stylish jeans, casual wear, modern fit, comfortable jeans, versatile fashion, men's clothing, semi-formal jeans, trendy jeans"
+        },
+        "validation": {
+            "Title length": true,
+            "Description length": true,
+            "Number of features": true,
+            "Number of SEO keywords": true
+        },
+        "validation_passed": true
+    },
+    {
+        "product": {
+            "id": 59263,
+            "name": "Titan Women Silver Watch",
+            "category": "Accessories",
+            "article_type": "Watches",
+            "colour": "Silver",
+            "price": 29.99,
+            "currency": "USD",
+            "price_is_simulated": true,
+            "image_path": ".cache/products/images/59263.jpg"
+        },
+        "model": "gpt-4o-mini",
+        "listing": {
+            "title": "Titan Women Silver Watch \u2013 Elegant Timepiece",
+            "description": "The Titan Women Silver Watch exudes sophistication and grace with its sleek silver finish. Designed for the modern woman, this watch features a minimalist dial that beautifully contrasts the shiny band, making it a versatile accessory for any outfit. Its elegant appearance ensures it maintains a timeless look, perfect for ladies who appreciate both style and functionality.\n\nCrafted for various occasions, this watch seamlessly transitions from day to night, whether you're at the office, attending a formal event, or enjoying a casual gathering with friends. Pair it with a chic dress or a simple pair of jeans and a stylish top; this watch complements any attire effortlessly. Its lightweight design guarantees comfort, making it an ideal choice for all-day wear.\n\nElevate your accessory collection with the Titan Women Silver Watch. Not only does it serve as a reliable timekeeper, but it also stands as a statement piece that embodies elegance. Its straightforward design and quality craftsmanship ensure that it will remain a favorite for years to come, making it a must-have for anyone seeking timeless beauty.",
+            "features": [
+                "Sleek silver finish for a sophisticated look",
+                "Minimalist dial design enhances versatility",
+                "Lightweight for all-day comfort",
+                "Perfect for both casual and formal occasions",
+                "Durable construction ensures long-lasting use",
+                "Easy-to-read time display"
+            ],
+            "keywords": "Titan watch, women\u2019s silver watch, elegant accessories, fashion watch, minimalist design, versatile timepiece, chic women\u2019s watch, lightweight jewelry, modern women\u2019s accessories, formal wear, casual style, timeless elegance"
+        },
+        "validation": {
+            "Title length": true,
+            "Description length": true,
+            "Number of features": true,
+            "Number of SEO keywords": true
+        },
+        "validation_passed": true
+    },
+    {
+        "product": {
+            "id": 21379,
+            "name": "Manchester United Men Solid Black Track Pants",
+            "category": "Apparel",
+            "article_type": "Track Pants",
+            "colour": "Black",
+            "price": 29.99,
+            "currency": "USD",
+            "price_is_simulated": true,
+            "image_path": ".cache/products/images/21379.jpg"
+        },
+        "model": "gpt-4o-mini",
+        "listing": {
+            "title": "Manchester United Men Solid Black Track Pants",
+            "description": "Elevate your wardrobe with these Manchester United Men\u2019s Solid Black Track Pants, designed for both comfort and style. The sleek black color provides a modern look, making them a versatile addition to any outfit. Featuring the iconic Manchester United logo, these track pants showcase your team pride while ensuring you stand out at any event.\n\nCrafted for the active lifestyle, these track pants are perfect for a variety of occasions. Whether you are hitting the gym, lounging at home, or watching the game with friends, their stylish yet functional design makes them the go-to choice. Pair them with a casual tee or a sporty hoodie for a complete look.\n\nThe lightweight fabric ensures all-day comfort, allowing for effortless movement whether you're on the field or off. Ideal for fans and fashion enthusiasts alike, these track pants are not just apparel; they're a statement. Show off your allegiance to Manchester United wherever you go!",
+            "features": [
+                "Iconic Manchester United logo",
+                "Sleek solid black color",
+                "Versatile for various occasions",
+                "Lightweight and comfortable fit",
+                "Stylish design for casual wear",
+                "Ideal for sports and lounging"
+            ],
+            "keywords": "Manchester United track pants, solid black pants, men's apparel, sportswear, casual wear, active lifestyle, comfortable track pants, iconic logo clothing, versatile men's fashion, gym pants, team pride merchandise, stylish joggers"
+        },
+        "validation": {
+            "Title length": true,
+            "Description length": true,
+            "Number of features": true,
+            "Number of SEO keywords": true
+        },
+        "validation_passed": true
+    }
+]

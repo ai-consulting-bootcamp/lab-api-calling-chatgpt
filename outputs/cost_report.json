@@ -1,0 +1,26 @@
+{
+    "total_tokens": 6909,
+    "estimated_total_cost_usd": 0.0012969000000000001,
+    "requests_with_usage": 2,
+    "requests": [
+        {
+            "product_id": 15970,
+            "tone": "formal",
+            "input_tokens": 3165,
+            "output_tokens": 295,
+            "cached_tokens": 0,
+            "total_tokens": 3460,
+            "estimated_cost_usd": 0.00065175
+        },
+        {
+            "product_id": 15970,
+            "tone": "casual",
+            "input_tokens": 3165,
+            "output_tokens": 284,
+            "cached_tokens": 0,
+            "total_tokens": 3449,
+            "estimated_cost_usd": 0.00064515
+        }
+    ],
+    "errors": []
+}

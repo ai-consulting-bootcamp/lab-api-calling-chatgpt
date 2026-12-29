@@ -1,0 +1,27 @@
+{
+    "product": {
+        "id": 15970,
+        "name": "Turtle Check Men Navy Blue Shirt",
+        "category": "Apparel",
+        "article_type": "Shirts",
+        "colour": "Navy Blue",
+        "price": 29.99,
+        "currency": "USD",
+        "price_is_simulated": true,
+        "image_path": ".cache/products/images/15970.jpg"
+    },
+    "model": "gpt-4o-mini",
+    "listing": {
+        "title": "Navy Blue Turtle Check Shirt for Men",
+        "description": "Elevate your wardrobe with the Turtle Check Men\u2019s Navy Blue Shirt, a versatile piece perfect for any occasion. Featuring a classic check pattern, this shirt brings a modern twist to timeless styling. The navy blue hue complements various outfits, making it a staple for both casual and semi-formal settings.\n\nCrafted for comfort and style, this shirt pairs well with jeans for a laid-back look or chinos for a more polished appearance. Its short sleeves and checked design keep you cool and stylish, whether you're at a weekend brunch or an afternoon gathering. Dress it up or down effortlessly, making it the ideal addition to your collection.\n\nWith a sharp collar and quality finish, this shirt is designed for the contemporary man who values both fashion and functionality. Perfect for layering or wearing solo, it guarantees you'll look sharp while feeling comfortable. Add this navy blue essential to your closet and redefine your style game today.",
+        "features": [
+            "Classic navy blue color",
+            "Stylish check pattern",
+            "Short sleeve design",
+            "Versatile for casual or semi-formal wear",
+            "Sharp collar for a polished look",
+            "Easy to pair with jeans or chinos"
+        ],
+        "keywords": "men's navy blue shirt, turtle check shirt, casual shirts, short sleeve shirts, stylish men's apparel, versatile shirts, check pattern shirt, comfortable men's clothing, semi-formal shirts, quality finish shirts, modern men's fashion, men's wardrobe essentials"
+    }
+}

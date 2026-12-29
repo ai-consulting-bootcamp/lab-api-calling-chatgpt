@@ -1,0 +1,52 @@
+[
+    {
+        "product_id": 15970,
+        "product_name": "Turtle Check Men Navy Blue Shirt",
+        "tone": "formal",
+        "listing": {
+            "title": "Turtle Check Men Navy Blue Shirt - Stylish Casual Wear",
+            "description": "Elevate your wardrobe with the Turtle Check Men Navy Blue Shirt. This stylish shirt features a sophisticated check pattern, providing a modern twist to a classic design. The navy blue color adds depth, making it a versatile addition to any outfit.\n\nPerfect for various occasions, this shirt can be dressed up for a business casual event or dressed down for a relaxed weekend outing. Pair it with tailored trousers for the office or your favorite jeans for a casual meet-up with friends. The shirt\u2019s stylish appearance ensures you\u2019ll always look your best.\n\nCrafted for comfort and elegance, the Turtle Check Men Navy Blue Shirt complements a range of personal styles. Whether you\u2019re attending a family gathering or enjoying a night out, this shirt guarantees a polished look. Make it a staple in your collection for an effortlessly chic ensemble.",
+            "features": [
+                "Stylish check pattern design",
+                "Rich navy blue color",
+                "Suitable for various occasions",
+                "Effortless casual and business casual wear",
+                "Comfortable fit",
+                "Easy to pair with multiple outfits"
+            ],
+            "keywords": "Turtle Check shirt, men's navy blue shirt, casual apparel, stylish men's clothing, business casual shirt, versatile men's wear, check pattern shirt, fashionable shirts for men, men's wardrobe essentials, comfortable shirts, navy blue apparel, summer fashion"
+        },
+        "validation": {
+            "Title length": true,
+            "Description length": false,
+            "Number of features": true,
+            "Number of SEO keywords": true
+        },
+        "validation_passed": false
+    },
+    {
+        "product_id": 15970,
+        "product_name": "Turtle Check Men Navy Blue Shirt",
+        "tone": "casual",
+        "listing": {
+            "title": "Stylish Navy Blue Turtle Check Men's Shirt",
+            "description": "Elevate your style with our Turtle Check Men Navy Blue Shirt. Featuring a modern check pattern, this shirt effortlessly combines comfort and fashion. The rich navy blue color makes it a versatile addition to your wardrobe, perfect for any occasion.\n\nPair it with jeans for a casual day out or dress it up with chinos for a smarter look. Whether you are heading to a casual lunch with friends or a laid-back office environment, this shirt has got you covered. The short sleeves add a relaxed feel, making it perfect for warm days.\n\nCrafted for easy pairing, this shirt works great with various accessories. Add a watch or a bracelet for a touch of personality. The Turtle Check Men Navy Blue Shirt is not just a piece of clothing; it's a statement of style and confidence, suitable for every modern man's closet.",
+            "features": [
+                "Stylish check pattern",
+                "Rich navy blue color",
+                "Short sleeves for comfort",
+                "Versatile for various occasions",
+                "Easy to pair with accessories",
+                "Perfect for casual and smart looks"
+            ],
+            "keywords": "men's shirt, navy blue shirt, checked shirt, casual wear, smart casual, summer fashion, short sleeve shirt, everyday style, Turtle Check shirt, men's apparel, stylish shirt, versatile clothing"
+        },
+        "validation": {
+            "Title length": true,
+            "Description length": false,
+            "Number of features": true,
+            "Number of SEO keywords": true
+        },
+        "validation_passed": false
+    }
+]
